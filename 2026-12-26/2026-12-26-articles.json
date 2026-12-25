@@ -3,143 +3,153 @@
   "articles": [
     {
       "sourceId": "github-trending",
+      "title": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "excerpt": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "meta": "Python · ★ 17,920 · 🍴 2,547 · 📈 1,026 stars today",
+      "category": "tech",
+      "source": "GitHub Trending",
+      "summary": "Horizon 是一个 AI 驱动的个人新闻雷达，利用大语言模型从信息源中筛选、聚合并生成中英双语的每日简报。它解决的是信息过载与筛选成本高的问题，帮助用户快速掌握全球要闻。适合科技从业者、跨境资讯需求者或希望减少刷新闻时间的用户，通过定制化订阅实现高效情报获取。"
+    },
+    {
+      "sourceId": "github-trending",
       "title": "ccch1mneyyy/dsh-Go",
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "excerpt": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "meta": "Dart · ★ 77,134 · 🍴 3,203 · 📈 2,386 stars today",
+      "meta": "Dart · ★ 77,509 · 🍴 3,219 · 📈 2,386 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "dsh-Go 将 DeepSeek Harness 等 AI Agent 封装为手机本地可运行的轻量工具，支持在移动端直接运行，并能远程操控电脑上的 Agent 实例。适合移动办公场景，通过手机即可调度远程桌面上的自动化任务。"
+      "summary": "dsh-go 是一个轻量级终端工具，允许将 DeepSeek、Harness、Claude Code 及 Codex 等 AI Agent 集成到移动端或本地设备中运行。它支持手机本机执行任务，也可作为远程控制节点指挥电脑端工作流。采用 Go 语言编写，注重便携性与低资源占用，适合开发者在移动端进行代码审查、自动化运维或远程编码等场景。"
     },
     {
       "sourceId": "github-trending",
       "title": "google-gemini/demolab",
       "url": "https://github.com/google-gemini/demolab",
       "excerpt": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "meta": "JavaScript · ★ 9,966 · 🍴 625 · 📈 882 stars today",
+      "meta": "JavaScript · ★ 10,121 · 🍴 632 · 📈 882 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "Google Gemini 团队开源的演示实验室，收集了构建和复现 Gemini 模型演示所需的 Skills、提示词和脚本。开发者可参考这些资源，快速搭建基于 Gemini 的多模态交互原型，用于产品原型验证与教学。"
+      "summary": "demolab 是 Google Gemini 官方开源的演示复现仓库，收录了构建和重现 Gemini 模型相关 Demo 所需的技能脚本、提示词工程及配置代码。它降低了开发者复现官方演示的门槛，提供了可参考的生产级 AI 应用实现范例。适合希望学习 Gemini 生态、集成多模态能力或研究提示词优化策略的研究者与工程师。"
     },
     {
       "sourceId": "github-trending",
       "title": "alibaba/open-code-review",
       "url": "https://github.com/alibaba/open-code-review",
       "excerpt": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "meta": "Go · ★ 61,157 · 🍴 4,733 · 📈 455 stars today",
+      "meta": "Go · ★ 61,238 · 🍴 4,736 · 📈 455 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "阿里巴巴开源的混合架构代码审查工具，结合确定性流水线与 LLM Agent 实现快速、安全、高效审查。支持精确到行的评论和内置多语言规则集（如 NPE 检测），已在阿里大规模生产环境验证，适合企业级代码质量管控。"
+      "summary": "open-code-review 是阿里巴巴开源的企业级代码审查工具，采用确定性流水线与大语言模型 Agent 混合架构，提供精准的行级评论。内置多语言规则集，可自动检测空指针等常见缺陷，兼顾审查速度与准确率。已在阿里大规模生产环境验证，适合大型工程团队集成到 CI/CD 流程中，提升代码质量与审查效率。"
     },
     {
       "sourceId": "github-trending",
       "title": "mlflow/mlflow",
       "url": "https://github.com/mlflow/mlflow",
       "excerpt": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-      "meta": "Python · ★ 30,201 · 🍴 6,838 · 📈 95 stars today",
+      "meta": "Python · ★ 30,279 · 🍴 6,844 · 📈 95 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "MLflow 是开源的 AI 工程平台，为 Agent、LLM 和机器学习模型提供调试、评估、监控和优化的统一工作流。团队可通过其控制实验追踪、模型注册和部署，确保生产级 AI 应用的可观测性与可复现性，适用于各类规模的 MLOps 场景。"
+      "summary": "MLflow 是面向 AI 工程实践的开源平台，专为智能体、大语言模型及机器学习模型的调试、评估、监控与优化而设计。它帮助团队在可控成本下构建生产级 AI 应用，支持实验跟踪与模型部署管理。广泛应用于数据科学团队，适合需要管理复杂 AI 生命周期、确保模型可复现性及规模化部署的工程师与架构师。"
     },
     {
       "sourceId": "github-trending",
       "title": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "excerpt": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "meta": "Python · ★ 171,371 · 🍴 17,836 · 📈 1,963 stars today",
+      "meta": "Python · ★ 171,643 · 🍴 17,857 · 📈 1,963 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "一个为 AI 代理提供设计智能的 Skill，用于在多个平台上构建专业级 UI/UX。内置设计系统知识、组件规范和交互模式，帮助开发者利用 AI 生成符合设计原则的界面，适合前端快速原型设计和设计系统集成。"
+      "summary": "ui-ux-pro-max-skill 是一个为 AI 编码工具提供设计智能的插件，支持跨平台生成专业级 UI/UX 界面。它将设计系统知识注入开发流程，确保生成的代码符合视觉一致性与交互规范。适用于使用 AI 辅助编程的开发者，快速构建高质量前端界面，解决 AI 生成 UI 往往缺乏设计美感与专业性的痛点，覆盖 Web 及移动端场景。"
     },
     {
       "sourceId": "github-trending",
       "title": "kalil0321/reverse-api-engineer",
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "excerpt": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "meta": "Python · ★ 11,084 · 🍴 1,030 · 📈 1,522 stars today",
+      "meta": "Python · ★ 11,390 · 🍴 1,061 · 📈 1,522 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "将任意网站逆向工程为类型化 API 客户端的工具，可配合 Claude Code、Codex、Cursor 和 OpenCode 使用。通过自动分析网络请求和响应结构，生成带 TypeScript 类型的调用代码，极大简化了前端对接第三方服务的开发流程。"
+      "summary": "reverse-api-engineer 是一个逆向工程工具，能将任意网站的交互逻辑转换为强类型的 API 客户端代码。它兼容 Claude Code、Codex 及 Cursor 等 AI 编程环境，通过自动解析前端请求生成可用的接口定义。适合需要对接无官方 API 的第三方网站、进行自动化数据采集或构建中间件的开发人员，大幅减少手动编写请求的逻辑成本。"
     },
     {
       "sourceId": "github-trending",
       "title": "Gamer92000/echo-dot-assist",
       "url": "https://github.com/Gamer92000/echo-dot-assist",
       "excerpt": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-      "meta": "C · ★ 3,615 · 🍴 332 · 📈 293 stars today",
+      "meta": "C · ★ 3,715 · 🍴 339 · 📈 293 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "将 Amazon Echo Dot 3、Dot 2 和 Echo 2 改造成本地 Home Assistant 语音卫星。保留 Amazon 的麦克风处理和唤醒词引擎，用小型的 C 守护进程替换 Alexa，并通过 ESPHome 协议与 Home Assistant 通信，实现完全离线的智能家居语音控制。"
+      "summary": "echo-dot-assist 将旧款 Amazon Echo 设备改造为 Home Assistant 的本地语音卫星，保留亚马逊麦克风处理与唤醒词引擎，但用小型 C 守护进程替换 Alexa 后端。通过 ESPHome 协议通信，实现语音指令本地化解析与执行。适合智能家居爱好者，既能复用闲置硬件，又保障数据隐私，避免云端依赖，构建完全离线可控的语音控制体系。"
     },
     {
       "sourceId": "github-trending",
       "title": "ccch1mneyyy/dsh-TUI",
       "url": "https://github.com/ccch1mneyyy/dsh-TUI",
       "excerpt": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
-      "meta": "TypeScript · ★ 9,581 · 🍴 463 · 📈 55 stars today",
+      "meta": "TypeScript · ★ 9,633 · 🍴 466 · 📈 55 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "DSH 官方首推的终端 UI 插件，以高性能、低开销著称，界面包含可爱的像素鲸鱼动画，支持流畅的鼠标交互。通过 npm 一键安装即可使用，适合在终端环境中快速操作 DeepSeek Harness 等 Agent 工具。"
+      "summary": "dsh-TUI 是 DSH 官方推荐的终端界面插件，主打高性能、低资源占用与流畅的鼠标交互体验，并包含可爱的像素鲸鱼视觉元素。通过 npm 一键安装，可快速增强终端的可视化操作能力。适合追求高效开发体验的终端用户，在命令行环境中进行复杂任务管理时，提供更直观、美观且响应迅速的人机交互界面。"
     },
     {
       "sourceId": "github-trending",
       "title": "pydantic/monty",
       "url": "https://github.com/pydantic/monty",
       "excerpt": "A secure Python sandbox, written in Rust, for code written by AI.",
-      "meta": "Rust · ★ 10,109 · 🍴 597 · 📈 281 stars today",
+      "meta": "Rust · ★ 10,183 · 🍴 602 · 📈 281 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "pydantic 团队开发的 Rust 安全 Python 沙箱，专为隔离 AI 生成的代码而设计。利用 Rust 的内存安全和性能优势，在受限环境中运行不可信 Python 代码，防止恶意操作，适用于 AI 代码执行和自动化任务的安全隔离。"
+      "summary": "monty 是由 pydantic 团队开发的 Rust 编写的 Python 安全沙箱，专为隔离运行 AI 生成的不可信代码而设计。它通过资源限制与系统调用过滤防止恶意操作，保障宿主机安全。适用于需要执行动态生成脚本的自动化平台、AI 代码助手后端服务，确保在沙箱环境下安全测试或运行用户提交的代码逻辑。"
     },
     {
       "sourceId": "github-trending",
       "title": "armanlife/arman-vpn-client",
       "url": "https://github.com/armanlife/arman-vpn-client",
       "excerpt": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
-      "meta": "Go · ★ 2,306 · 🍴 151 · 📈 396 stars today",
+      "meta": "Go · ★ 2,445 · 🍴 152 · 📈 396 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "非官方 Firefox VPN 客户端，支持 Android、Windows、macOS 和 Linux 多平台，使用 Mozilla 账户登录即可使用。为用户提供跨设备的隐私保护连接方案，适合在不同操作系统间统一管理 VPN 连接。"
+      "summary": "arman-vpn-client 是一个非官方的 Firefox VPN 客户端，支持 Android、Windows、macOS 及 Linux 多平台运行，可直接对接 Mozilla 账户实现网络隐私保护。它复用现有浏览器生态的加密隧道能力，提供轻量级的跨平台虚拟专用网络服务。适合注重隐私、习惯使用 Firefox 浏览器且希望减少独立客户端安装依赖的用户，随时随地保护上网安全。"
     },
     {
       "sourceId": "github-trending",
       "title": "thesysdev/openui",
       "url": "https://github.com/thesysdev/openui",
       "excerpt": "The Open Standard for Generative UI",
-      "meta": "TypeScript · ★ 25,690 · 🍴 1,687 · 📈 301 stars today",
+      "meta": "TypeScript · ★ 25,906 · 🍴 1,707 · 📈 301 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "生成式 UI 的开放标准，定义了一种描述性 UI 语言，使 AI 代理能动态生成和渲染用户界面。通过标准化协议，前端框架和 AI 模型可无缝协作，适合构建自适应界面和动态交互应用，推动生成式 UI 的互操作性。"
+      "summary": "openui 是由 Thesys 推出的生成式 UI 开放标准，旨在规范 AI 模型如何动态生成和渲染用户界面。它定义了数据与视图层之间的交互协议，使不同框架与模型能无缝协作产出一致的界面输出。适合前端架构师与 AI 应用开发者，用于构建可互操作的智能界面系统，解决生成式 UI 生态碎片化、缺乏统一规范的行业痛点。"
     },
     {
       "sourceId": "github-trending",
       "title": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
       "excerpt": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-      "meta": "Python · ★ 65,976 · 🍴 14,414 · 📈 267 stars today",
+      "meta": "Python · ★ 66,027 · 🍴 14,416 · 📈 267 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "LiteLLM 是最快、最轻的 AI 网关，采用 Rust 核心和 Python SDK。支持以 OpenAI 或原生格式调用 100 多种 LLM API，内置成本追踪、护栏、负载均衡和日志功能，可统一管理 Bedrock、Azure、OpenAI、Anthropic 等供应商，适合大规模 AI 应用的后端集成。"
+      "summary": "litellm 是一款基于 Rust 核心与 Python SDK 的高性能 AI 网关，支持以 OpenAI 格式调用 100 多家大语言模型 API。内置成本追踪、安全护栏、负载均衡与日志记录功能，统一处理 Bedrock、Azure 等异构接口。适合企业级应用开发者，用于简化多模型集成复杂度，优化调用成本，并实现对生产环境 LLM 服务的统一监控与管理。"
     },
     {
       "sourceId": "github-trending",
       "title": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "excerpt": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "meta": "Python · ★ 7,286 · 🍴 727 · 📈 127 stars today",
+      "meta": "Python · ★ 7,360 · 🍴 729 · 📈 127 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "Agent 技能集合，能将用户请求转化为 2D 游戏美术资源，包括角色、动作、地图，甚至生成可在浏览器中游玩的完整游戏。适合独立游戏开发者快速生成原型素材，以及 AI 辅助的创意游戏设计工作流。"
+      "summary": "agent-sprite-forge 是一套专为 AI 智能体设计的技能库，能将文本请求转化为可直接在浏览器中运行的 2D 游戏美术资源，包括角色、动作、地图乃至完整游戏。它整合了程序化生成技术与前端渲染能力，降低游戏原型开发门槛。适合独立开发者或创意工作者，快速验证游戏概念或为 AI 助手增加趣味交互内容。"
     },
     {
       "sourceId": "github-trending",
       "title": "pingdotgg/t3code",
       "url": "https://github.com/pingdotgg/t3code",
       "excerpt": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "meta": "TypeScript · ★ 111,867 · 🍴 18,451 · 📈 1,283 stars today",
+      "meta": "TypeScript · ★ 112,141 · 🍴 18,481 · 📈 1,283 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "跨设备控制 Claude Code、Codex 等编码 Agent 的最佳方式，支持从任意电脑或手机远程操控。通过 Web 界面或移动端连接本地会话，提供无缝的远程编码体验，适合移动办公和多设备协作场景。"
+      "summary": "t3code 是一个远程控制工具，允许用户从任意电脑或手机远程操控 Claude Code、Codex 等 AI 编程智能体。它通过安全的连接协议转发指令，实现跨设备无缝协作，打破本地环境限制。适合需要随时随地处理代码任务、进行远程调试或协同开发的专业开发者，提升工作灵活性，实现真正的移动办公与异步编码体验。"
     },
     {
       "sourceId": "v2ex-hot",
@@ -181,7 +191,7 @@
       "sourceId": "v2ex-hot",
       "title": "用国内 Visa 卡在苹果美国官网买礼品卡，试了 5 次，成功了 1 次",
       "url": "https://www.v2ex.com/t/1267026",
-      "excerpt": "29 回复 · Apple 节点",
+      "excerpt": "30 回复 · Apple 节点",
       "publishedAt": "2026-12-23T08:48:46.000Z",
       "category": "tech",
       "source": "V2EX"
@@ -260,19 +270,28 @@
     },
     {
       "sourceId": "v2ex-hot",
-      "title": "CVE-2026-114015 ： 陌生的 wifi 别乱连",
-      "url": "https://www.v2ex.com/t/1266955",
-      "excerpt": "13 回复 · Apple 节点",
-      "publishedAt": "2026-12-23T06:32:56.000Z",
+      "title": "Tkinter 的正确使用方法。。",
+      "url": "https://www.v2ex.com/t/1243855",
+      "excerpt": "12 回复 · Python 节点",
+      "publishedAt": "2026-09-22T02:17:16.000Z",
       "category": "tech",
       "source": "V2EX"
     },
     {
       "sourceId": "v2ex-hot",
-      "title": "Tkinter 的正确使用方法。。",
-      "url": "https://www.v2ex.com/t/1243855",
-      "excerpt": "12 回复 · Python 节点",
-      "publishedAt": "2026-09-22T02:17:16.000Z",
+      "title": "未来人和 AI 的关系！",
+      "url": "https://www.v2ex.com/t/1267649",
+      "excerpt": "11 回复 · 程序员 节点",
+      "publishedAt": "2026-12-25T09:16:58.000Z",
+      "category": "tech",
+      "source": "V2EX"
+    },
+    {
+      "sourceId": "v2ex-hot",
+      "title": "御三家唯独 codex 不重制，我太难受了",
+      "url": "https://www.v2ex.com/t/1267648",
+      "excerpt": "11 回复 · 程序员 节点",
+      "publishedAt": "2026-12-25T09:09:11.000Z",
       "category": "tech",
       "source": "V2EX"
     },
@@ -287,15 +306,6 @@
     },
     {
       "sourceId": "v2ex-hot",
-      "title": "御三家唯独 codex 不重制，我太难受了",
-      "url": "https://www.v2ex.com/t/1267648",
-      "excerpt": "10 回复 · 程序员 节点",
-      "publishedAt": "2026-12-25T09:09:11.000Z",
-      "category": "tech",
-      "source": "V2EX"
-    },
-    {
-      "sourceId": "v2ex-hot",
       "title": "Python 3.15 正式发布, 添加不少新东西",
       "url": "https://www.v2ex.com/t/1248327",
       "excerpt": "10 回复 · Python 节点",
@@ -305,10 +315,10 @@
     },
     {
       "sourceId": "v2ex-hot",
-      "title": "未来人和 AI 的关系！",
-      "url": "https://www.v2ex.com/t/1267649",
+      "title": "2026 年底的如今还需要人工维护内部文档吗",
+      "url": "https://www.v2ex.com/t/1267704",
       "excerpt": "9 回复 · 程序员 节点",
-      "publishedAt": "2026-12-25T09:16:58.000Z",
+      "publishedAt": "2026-12-25T14:37:34.000Z",
       "category": "tech",
       "source": "V2EX"
     },
@@ -359,10 +369,10 @@
     },
     {
       "sourceId": "v2ex-hot",
-      "title": "和朋友聊天，他说只要让 qwen3.8-fn, strata 推理的，一直跑就能把 fcitx 用 rust 实现一遍，跑了一周你们猜怎么样",
-      "url": "https://www.v2ex.com/t/1260900",
-      "excerpt": "4 回复 · Linux 节点",
-      "publishedAt": "2026-11-30T04:15:20.000Z",
+      "title": "google 日区学生 pro 掉了",
+      "url": "https://www.v2ex.com/t/1267690",
+      "excerpt": "4 回复 · 程序员 节点",
+      "publishedAt": "2026-12-25T13:00:01.000Z",
       "category": "tech",
       "source": "V2EX"
     },
@@ -370,7 +380,7 @@
       "sourceId": "linuxdo",
       "title": "【51周】周五了来点轻松的，抽个 Premium 名额",
       "url": "https://linux.do/t/topic/3426537",
-      "excerpt": "从揭秘一下 Premium 分组继续讨论： 上次 Premium抽奖 又是上千回复，燃烧了不少社区积分，非常好，我们决定每周烧一下。 刚在调试社区2026回顾功能，佬友提醒该抽奖了，一看又到了周五，那大家轻松点，抽个 Premium 名额。至于 Premium 是什么，看上面的前情帖子吧。 奖品：Premium 名额 x 1 Mon, Dec 28, 2026 12:00 AM CST 2026年你的社区回顾已送达，速速前往查看吧： https://linux.do/my/activity/rewind 1178 个帖子 - 1178 位参与者 阅读完整话题",
+      "excerpt": "从揭秘一下 Premium 分组继续讨论： 上次 Premium抽奖 又是上千回复，燃烧了不少社区积分，非常好，我们决定每周烧一下。 刚在调试社区2026回顾功能，佬友提醒该抽奖了，一看又到了周五，那大家轻松点，抽个 Premium 名额。至于 Premium 是什么，看上面的前情帖子吧。 奖品：Premium 名额 x 1 Mon, Dec 28, 2026 12:00 AM CST 2026年你的社区回顾已送达，速速前往查看吧： https://linux.do/my/activity/rewind 1203 个帖子 - 1203 位参与者 阅读完整话题",
       "publishedAt": "2026-12-25T02:42:44.000Z",
       "category": "tech",
       "source": "LinuxDo"
@@ -386,10 +396,10 @@
     },
     {
       "sourceId": "linuxdo",
-      "title": "卧槽，我爱你们😍",
-      "url": "https://linux.do/t/topic/3425010",
-      "excerpt": "太给力了兄弟们，你们就是我的神，我还能吃上这个 今晚候机的时候，看到这个页面，还在想怎么 5 个还缺一个，这个矩阵不满，有点难受，心想事成了属于是！哈哈 44 个帖子 - 32 位参与者 阅读完整话题",
-      "publishedAt": "2026-12-24T17:04:51.000Z",
+      "title": "纪念毛主席诞辰 133 周年",
+      "url": "https://linux.do/t/topic/3431229",
+      "excerpt": "缅怀人民领袖 战无不胜的毛泽东思想万岁！ 28 个帖子 - 24 位参与者 阅读完整话题",
+      "publishedAt": "2026-12-25T16:09:43.000Z",
       "category": "tech",
       "source": "LinuxDo"
     },
@@ -413,15 +423,6 @@
     },
     {
       "sourceId": "linuxdo",
-      "title": "为了在许愿的时候生成好看的UI，让AI整理了一些前端模板",
-      "url": "https://linux.do/t/topic/3424964",
-      "excerpt": "目前整理收集的数量还不太多，佬友们有什么好看的模板吗？ ui.nite07.com UI 风格图鉴 · 38 种界面风格参考 30 个帖子 - 27 位参与者 阅读完整话题",
-      "publishedAt": "2026-12-24T16:47:04.000Z",
-      "category": "tech",
-      "source": "LinuxDo"
-    },
-    {
-      "sourceId": "linuxdo",
       "title": "一个 LinuxDo 问题.jpg",
       "url": "https://linux.do/t/topic/3426296",
       "excerpt": "你以为是啥 我的五词又是一句话 出来挨抽 @stevessr @stevessrbackup 备份号一起抽 全勤喵 35 个帖子 - 34 位参与者 阅读完整话题",
@@ -431,19 +432,19 @@
     },
     {
       "sourceId": "linuxdo",
-      "title": "【皮皮智绘】公益站上线模型gemini-helium/gemini-4-hydrogen/gemini-3.1-flash-image(挂了）",
-      "url": "https://linux.do/t/topic/3427027",
-      "excerpt": "本帖使用社区公益推广，符合推广要求。我申明并遵循社区要求的以下内容： 我的项目是免费使用的，无收费（变相收费、赞助）部分： 是 我的帖子已经打上 公益推广 标签： 是 我的项目属于个人项目，与公司或商业机构无关： 是 我的项目不存在QQ、TG等群组引流： 是 我的项目不存在非运营必要的网站引流： 是 我的项目不存在为他人推广、AFF： 是 我的项目无关联的商业项目： 是 我的站点存在登录，并已接入 LINUX DO Connect： 是 我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是 以上选择我承诺是永久有效的，接受社区和佬友监督： 是 生图网站地址：https://pipiwan",
-      "publishedAt": "2026-12-25T03:23:47.000Z",
+      "title": "全仓allin，一把亏光，家里破产了",
+      "url": "https://linux.do/t/topic/3427940",
+      "excerpt": "老爸把钱全都塞给一个建行亲戚，所谓帮忙完成存单任务，目前这亲戚期货已爆仓进局子，目测等毕业需要自己省吃俭用买房买车了 101 个帖子 - 59 位参与者 阅读完整话题",
+      "publishedAt": "2026-12-25T06:05:07.000Z",
       "category": "tech",
       "source": "LinuxDo"
     },
     {
       "sourceId": "linuxdo",
-      "title": "全仓allin，一把亏光，家里破产了",
-      "url": "https://linux.do/t/topic/3427940",
-      "excerpt": "老爸把钱全都塞给一个建行亲戚，所谓帮忙完成存单任务，目前这亲戚期货已爆仓进局子，目测等毕业需要自己省吃俭用买房买车了 100 个帖子 - 58 位参与者 阅读完整话题",
-      "publishedAt": "2026-12-25T06:05:07.000Z",
+      "title": "【皮皮智绘】公益站上线模型gemini-helium/gemini-4-hydrogen/gemini-3.1-flash-image(挂了）",
+      "url": "https://linux.do/t/topic/3427027",
+      "excerpt": "本帖使用社区公益推广，符合推广要求。我申明并遵循社区要求的以下内容： 我的项目是免费使用的，无收费（变相收费、赞助）部分： 是 我的帖子已经打上 公益推广 标签： 是 我的项目属于个人项目，与公司或商业机构无关： 是 我的项目不存在QQ、TG等群组引流： 是 我的项目不存在非运营必要的网站引流： 是 我的项目不存在为他人推广、AFF： 是 我的项目无关联的商业项目： 是 我的站点存在登录，并已接入 LINUX DO Connect： 是 我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是 以上选择我承诺是永久有效的，接受社区和佬友监督： 是 生图网站地址：https://pipiwan",
+      "publishedAt": "2026-12-25T03:23:47.000Z",
       "category": "tech",
       "source": "LinuxDo"
     },
@@ -467,10 +468,10 @@
     },
     {
       "sourceId": "linuxdo",
-      "title": "送自己的圣诞节礼物喵",
-      "url": "https://linux.do/t/topic/3425250",
-      "excerpt": "圣诞节到啦，佬友们圣诞快乐喵～ 于是… （请忽略我乱糟糟的房间喵呜 满满的5大袋喵 商家拿编织袋装的，一开门都没发现，还以为谁家垃圾丢门口了。拉开一看才发现是我的零食（诶嘿～ 吃美了，现在好幸福呀喵w （点击了解更多详细信息） 20 个帖子 - 19 位参与者 阅读完整话题",
-      "publishedAt": "2026-12-24T20:38:40.000Z",
+      "title": "[开源推广] Skydive 的开源版Kalino 来了（附视频），可选 DeepSeek 或 Qwen4 驱动",
+      "url": "https://linux.do/t/topic/3430707",
+      "excerpt": "本帖使用社区开源推广，符合推广要求。我申明并遵循社区要求的以下内容： 我的帖子已经打上 开源推广 标签： 是 我的开源项目完整开源，无未开源部分： 是 我的开源项目已链接认可 LINUX DO 社区： 是 我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是 以上选择我承诺是永久有效的，接受社区和佬友监督： 是 以下为项目介绍正文内容，AI生成、润色内容已使用截图方式发出 OpenAI Skydive很强大，但是也很贵。于是我们尝试进行了复刻，开发了Kalino并将其完整开源，你可以跟Kalino实时语音交互，下命令，他会帮你操作电脑。（文末有实操录屏） GitHub：https://g",
+      "publishedAt": "2026-12-25T14:11:52.000Z",
       "category": "tech",
       "source": "LinuxDo"
     },
@@ -485,10 +486,10 @@
     },
     {
       "sourceId": "linuxdo",
-      "title": "[开源推广] Skydive 的开源版Kalino 来了（附视频），可选 DeepSeek 或 Qwen4 驱动",
-      "url": "https://linux.do/t/topic/3430707",
-      "excerpt": "本帖使用社区开源推广，符合推广要求。我申明并遵循社区要求的以下内容： 我的帖子已经打上 开源推广 标签： 是 我的开源项目完整开源，无未开源部分： 是 我的开源项目已链接认可 LINUX DO 社区： 是 我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是 以上选择我承诺是永久有效的，接受社区和佬友监督： 是 以下为项目介绍正文内容，AI生成、润色内容已使用截图方式发出 OpenAI Skydive很强大，但是也很贵。于是我们尝试进行了复刻，开发了Kalino并将其完整开源，你可以跟Kalino实时语音交互，下命令，他会帮你操作电脑。（文末有实操录屏） GitHub：https://g",
-      "publishedAt": "2026-12-25T14:11:52.000Z",
+      "title": "【Lindo】为什么能直连L站？什么原理？几张图说清楚",
+      "url": "https://linux.do/t/topic/3430493",
+      "excerpt": "【开源：Lindo】Linux do 安卓 / 鸿蒙 Next！Win / Mac / Linux 端！终于可以和大家见面了！！ 【Lindo】Linux Do 鸿蒙Next客户端（直连无需梯子） APPTest【预约名额】 最近经常遇到佬友在问直连是什么原理？ 实际上并非黑科技 Doh + Ech 也算是老生常谈了，以下几张图佬友们 佬友们，Lindo 目前还有很多的问题，日常感谢各位佬友们的包容度！以及提出意见建议的专业性！Lindo第一阶段架构也治理也结束了，今天晚上会推先 beta 版本，鸿蒙的周末审核会慢一些，下周一怎么也能过了… 另外不能连续看图的问题（因为上面图片很多）已经解决了",
+      "publishedAt": "2026-12-25T13:28:48.000Z",
       "category": "tech",
       "source": "LinuxDo"
     },
@@ -505,71 +506,8 @@
       "sourceId": "linuxdo",
       "title": "ChatGPT 圣诞福利，送一个月 Team 订阅",
       "url": "https://linux.do/t/topic/3427119",
-      "excerpt": "ChatGPT OCBC 、 Starryblu 、Ether、PayPal，Bybit，或者 Apple Pay 套银行卡也能过 实测 bybit套google过了，电脑过不去用手机google浏览器，手机更好过！ 我电脑死活过不去 139 个帖子 - 95 位参与者 阅读完整话题",
+      "excerpt": "ChatGPT OCBC 、 Starryblu 、Ether、PayPal，Bybit，或者 Apple Pay 套银行卡也能过 实测 bybit套google过了，电脑过不去用手机google浏览器，手机更好过！ 我电脑死活过不去 141 个帖子 - 96 位参与者 阅读完整话题",
       "publishedAt": "2026-12-25T03:33:47.000Z",
-      "category": "tech",
-      "source": "LinuxDo"
-    },
-    {
-      "sourceId": "linuxdo",
-      "title": "【Lindo】为什么能直连L站？什么原理？几张图说清楚",
-      "url": "https://linux.do/t/topic/3430493",
-      "excerpt": "【开源：Lindo】Linux do 安卓 / 鸿蒙 Next！Win / Mac / Linux 端！终于可以和大家见面了！！ 【Lindo】Linux Do 鸿蒙Next客户端（直连无需梯子） APPTest【预约名额】 最近经常遇到佬友在问直连是什么原理？ 实际上并非黑科技 Doh + Ech 也算是老生常谈了，以下几张图佬友们 佬友们，Lindo 目前还有很多的问题，日常感谢各位佬友们的包容度！以及提出意见建议的专业性！Lindo第一阶段架构也治理也结束了，今天晚上会推先 beta 版本，鸿蒙的周末审核会慢一些，下周一怎么也能过了… 另外不能连续看图的问题（因为上面图片很多）已经解决了",
-      "publishedAt": "2026-12-25T13:28:48.000Z",
-      "category": "tech",
-      "source": "LinuxDo"
-    },
-    {
-      "sourceId": "linuxdo",
-      "title": "学到新词，已婚群，“群内单身”，作为社会观察员，难道不应该讨论的是，为什么出现这种情况吗？",
-      "url": "https://linux.do/t/topic/3428243",
-      "excerpt": "加了个群，里面都是已婚的，进群就是“谈恋爱的”，说是“群内单身”，进群两周观察结论就是，很多夫妻异地的、夫妻不和的，也有喜欢刺激的，绝了，群主还给分配对象的，哈哈哈哈。 76 个帖子 - 54 位参与者 阅读完整话题",
-      "publishedAt": "2026-12-25T06:39:55.000Z",
-      "category": "tech",
-      "source": "LinuxDo"
-    },
-    {
-      "sourceId": "linuxdo",
-      "title": "禁止员工古法编程其实是有利于管理者进行项目管理的",
-      "url": "https://linux.do/t/topic/3427111",
-      "excerpt": "在ai出现之前，员工进行古法编程对管理者来说是一个纯黑盒，管理者看不懂代码，即使能看懂代码的，也没有时间去阅读员工的全部代码，顶多抽几个PR去审阅。 现在有了ai，如果能够禁止员工古法编程，仅支持员工进行vibe coding，好处非常多，甚至完全能够抵消ai编程自身的坏处。 1.高道德感的ai让员工埋雷变得比过去更困难，禁止员工直接接触代码，而是通过ai当中介接触代码，能通过ai本身的道德甲预防很多对公司代码的恶意行为。 2.生产效率极大提高，更省成本。这个老生常谈了，以前一个组要干的活，现在可能一个产品经理加一个全职vibe coder就能全干了，一个openai 500刀会员要远比一组全",
-      "publishedAt": "2026-12-25T03:32:45.000Z",
-      "category": "tech",
-      "source": "LinuxDo"
-    },
-    {
-      "sourceId": "linuxdo",
-      "title": "【Mazal】公益站，开放邀请码注册，deepseek狂欢",
-      "url": "https://linux.do/t/topic/3430004",
-      "excerpt": "我的项目是免费使用的，无收费（变相收费、赞助）部分： 是 （点击了解更多详细信息） 我的帖子已经打上 公益推广 标签： 是 我的项目属于个人项目，与公司或商业机构无关： 是 我的项目不存在QQ、TG等群组引流： 是 我的项目不存在非运营必要的网站引流： 是 我的项目不存在为他人推广、AFF： 是 我的项目无关联的商业项目： 是 我的 GitHub 项目无未开源部分： 是 我的站点存在登录，并已接入 LINUX DO Connect(包含青春版)： 是 我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是 以上选择我承诺是永久有效的，接受社区和佬友监督： 是 以上为项目介绍正文内容，AI生",
-      "publishedAt": "2026-12-25T11:29:24.000Z",
-      "category": "tech",
-      "source": "LinuxDo"
-    },
-    {
-      "sourceId": "linuxdo",
-      "title": "【RelayFor】邀请码&封号公告",
-      "url": "https://linux.do/t/topic/3430424",
-      "excerpt": "邀请码链接： cdk.linux.do LINUX DO CDK Linux Do 社区 CDK 快速分享平台 - 让分享变得更简单 封号名单： a: 6, b: 2, c: 3, d: 3, e: 4, f: 2, g: 2, h: 1, i: 1, j: 3, k: 3, l: 3, m: 8, n: 1, o: 3, p: 3, q: 4, r: 3, s: 9, t: 3, u: 1, v: 1, w: 6, x: 5, y: 2, z: 4, 1: 1, 3: 1, 5: 1, 6: 1, =: 1 本次为所有用户补齐余额到2.5刀，有效期72天。 over. cd-159e1af0",
-      "publishedAt": "2026-12-25T13:15:49.000Z",
-      "category": "tech",
-      "source": "LinuxDo"
-    },
-    {
-      "sourceId": "linuxdo",
-      "title": "85块钱我用AI手搓了妙控板",
-      "url": "https://linux.do/t/topic/3424969",
-      "excerpt": "先道个歉，标题有点标题党了。85 块钱其实只算了淘宝买的那块 8.4 寸电容触摸玻璃（带 USB 控制板），没把后面 3D 打印外壳的钱算进去……外壳确实超了点预算，让 AI 帮我画 3D 模型的时候画得比较厚重，用的材料太多，找淘宝光固化打整套花了 190 块。不过如果你就想低成本折腾，裸板垫张纸其实就能直接用，或者打印的时候不打左边的键盘槽，只打右边触控板那半边，能省下一大半钱。 先放一张拼好后的桌面成品图镇楼： 一开始其实不是想做妙控板 起因是我给 Mac mini 接了普通显示器，突发奇想能不能给显示器贴一层触控膜当触屏用。一开始拿 Codex 聊了半天红外框、电容膜和各种方案，聊着聊",
-      "publishedAt": "2026-12-24T16:49:28.000Z",
-      "category": "tech",
-      "source": "LinuxDo"
-    },
-    {
-      "sourceId": "linuxdo",
-      "title": "反重力Antigravity的圣诞礼物来了",
-      "url": "https://linux.do/t/topic/3425561",
-      "excerpt": "反重力今天重置额度了，而且这次是送的真重置，你原先重置时间到后会再次刷新额度。 我正常是后天刷新额度，佬友们啥时候？ 52 个帖子 - 45 位参与者 阅读完整话题",
-      "publishedAt": "2026-12-25T00:24:41.000Z",
       "category": "tech",
       "source": "LinuxDo"
     },
@@ -584,10 +522,82 @@
     },
     {
       "sourceId": "linuxdo",
+      "title": "【Mazal】公益站，开放邀请码注册，deepseek狂欢",
+      "url": "https://linux.do/t/topic/3430004",
+      "excerpt": "我的项目是免费使用的，无收费（变相收费、赞助）部分： 是 （点击了解更多详细信息） 我的帖子已经打上 公益推广 标签： 是 我的项目属于个人项目，与公司或商业机构无关： 是 我的项目不存在QQ、TG等群组引流： 是 我的项目不存在非运营必要的网站引流： 是 我的项目不存在为他人推广、AFF： 是 我的项目无关联的商业项目： 是 我的 GitHub 项目无未开源部分： 是 我的站点存在登录，并已接入 LINUX DO Connect(包含青春版)： 是 我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是 以上选择我承诺是永久有效的，接受社区和佬友监督： 是 以上为项目介绍正文内容，AI生",
+      "publishedAt": "2026-12-25T11:29:24.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "学到新词，已婚群，“群内单身”，作为社会观察员，难道不应该讨论的是，为什么出现这种情况吗？",
+      "url": "https://linux.do/t/topic/3428243",
+      "excerpt": "加了个群，里面都是已婚的，进群就是“谈恋爱的”，说是“群内单身”，进群两周观察结论就是，很多夫妻异地的、夫妻不和的，也有喜欢刺激的，绝了，群主还给分配对象的，哈哈哈哈。 76 个帖子 - 54 位参与者 阅读完整话题",
+      "publishedAt": "2026-12-25T06:39:55.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "OpenAI的API被盗刷了1w多块钱.....心死了",
+      "url": "https://linux.do/t/topic/3428546",
+      "excerpt": "号里本来有1000多刀的API，接了个LiteLLM给同事一起用，没设置限额，不知道为什么突然就被盗刷空了，这下还欠了OpenAI几百刀 45 个帖子 - 29 位参与者 阅读完整话题",
+      "publishedAt": "2026-12-25T07:19:44.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
       "title": "【Emrank 公益】圣诞小福利",
       "url": "https://linux.do/t/topic/3430212",
       "excerpt": "本帖使用社区公益推广，符合推广要求。我申明并遵循社区要求的以下内容： 我的项目是免费使用的，无收费（变相收费、赞助）部分： 是 我的帖子已经打上 公益推广 标签： 是 我的项目属于个人项目，与公司或商业机构无关： 是 我的项目不存在QQ、TG等群组引流： 是 我的项目不存在非运营必要的网站引流： 是 我的项目不存在为他人推广、AFF： 是 我的项目无关联的商业项目： 是 我的站点存在登录，并已接入 LINUX DO Connect： 是 我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是 以上选择我承诺是永久有效的，接受社区和佬友监督： 是 以下为项目介绍正文内容，AI生成、润色内容已",
       "publishedAt": "2026-12-25T12:25:40.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "【RelayFor】邀请码&封号公告",
+      "url": "https://linux.do/t/topic/3430424",
+      "excerpt": "邀请码链接： cdk.linux.do LINUX DO CDK Linux Do 社区 CDK 快速分享平台 - 让分享变得更简单 封号名单： a: 6, b: 2, c: 3, d: 3, e: 4, f: 2, g: 2, h: 1, i: 1, j: 3, k: 3, l: 3, m: 8, n: 1, o: 3, p: 3, q: 4, r: 3, s: 9, t: 3, u: 1, v: 1, w: 6, x: 5, y: 2, z: 4, 1: 1, 3: 1, 5: 1, 6: 1, =: 1 本次为所有用户补齐余额到2.5刀，有效期72天。 over. cd-159e1af0",
+      "publishedAt": "2026-12-25T13:15:49.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "禁止员工古法编程其实是有利于管理者进行项目管理的",
+      "url": "https://linux.do/t/topic/3427111",
+      "excerpt": "在ai出现之前，员工进行古法编程对管理者来说是一个纯黑盒，管理者看不懂代码，即使能看懂代码的，也没有时间去阅读员工的全部代码，顶多抽几个PR去审阅。 现在有了ai，如果能够禁止员工古法编程，仅支持员工进行vibe coding，好处非常多，甚至完全能够抵消ai编程自身的坏处。 1.高道德感的ai让员工埋雷变得比过去更困难，禁止员工直接接触代码，而是通过ai当中介接触代码，能通过ai本身的道德甲预防很多对公司代码的恶意行为。 2.生产效率极大提高，更省成本。这个老生常谈了，以前一个组要干的活，现在可能一个产品经理加一个全职vibe coder就能全干了，一个openai 500刀会员要远比一组全",
+      "publishedAt": "2026-12-25T03:32:45.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "反重力Antigravity的圣诞礼物来了",
+      "url": "https://linux.do/t/topic/3425561",
+      "excerpt": "反重力今天重置额度了，而且这次是送的真重置，你原先重置时间到后会再次刷新额度。 我正常是后天刷新额度，佬友们啥时候？ 52 个帖子 - 45 位参与者 阅读完整话题",
+      "publishedAt": "2026-12-25T00:24:41.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "claude 风控原理(更新中)",
+      "url": "https://linux.do/t/topic/3426680",
+      "excerpt": "问题解答 为什么我的ip很好还是会被kyc 因为只处理好了ip 忽略了其他被收集的环境信息 为什么 我用虚拟机和vps隔离了环境 还是会被kyc 只处理了使用环境 但是订阅环境没有补好 为什么 使用开源项目隔离了环境 还是被kyc 开源项目可能有某个相同指纹 多人使用更加容易被风控 可能您订阅环境没有补好 claude 风控上传的参数有什么 序号 参数 当前值 来源 不同值数量 中文解析 1 locale zh-TW Datadog 2 系统或应用语言区域，台湾繁体中文 2 device_id b1982ec4... LocalStore 1 本地设备唯一标识 3 sift_installat",
+      "publishedAt": "2026-12-25T02:52:23.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "这是从gpt3以来我使用过最过誉的模型,Gemini4 Neon",
+      "url": "https://linux.do/t/topic/3430402",
+      "excerpt": "从GPT-3开始一路大大小小的厂商和模型和模型用法换了一茬又一茬。一开始是GPT plus会员,然后是poe尝鲜,再到ds r1;从copilot和cursor.再到codex和dsh和反重力. Gemini4 Neon是我用过的顶级模型里最流脓最冲击波的一个,有的模型会让你很明显的感觉到模型能力极限,比如GPT4o,我拿一道数学题让它给出理论解而非数值解它确实做不到;有的模型会让你很明显的感觉到自己的ai用法要跟着它一起改变,比如ds4.1f 1017,我必须一直看着它思维链等它跑偏了马上拉回来或者看它做差不多了赶紧中断收尾.而重量级的Gemini4 Neon这一坨是只要你的任务带了1%的空",
+      "publishedAt": "2026-12-25T13:12:14.000Z",
       "category": "tech",
       "source": "LinuxDo"
     },
@@ -599,7 +609,7 @@
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "category": "tech",
       "source": "OpenAI News",
-      "summary": "OpenAI发布“Animating Worlds”预览，展示艺术家如何利用AI创建并精修完全可编辑的动画，拓展创意工作流程。"
+      "summary": "OpenAI 发布《Animating Worlds》深度预览，介绍艺术家如何使用 AI 创作并精细化制作完全可编辑的动画，拓展生成式媒体创作工具能力。"
     },
     {
       "sourceId": "openai-news",
@@ -609,7 +619,7 @@
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "category": "tech",
       "source": "OpenAI News",
-      "summary": "OpenAI研究AI智能体团队中的意外创意与社交行为，并探讨其对AI对齐与控制的意义。测试涉及多个智能体协作，发现非预期互动模式。"
+      "summary": "OpenAI 公布 EIM-1 实验报告，标题《A Sonnet for Another Machine》：在多智能体团队中观察到意外的创造性与社会行为，并探讨其对模型对齐与控制的含义。"
     },
     {
       "sourceId": "openai-news",
@@ -619,7 +629,7 @@
       "publishedAt": "2026-12-22T19:00:00.000Z",
       "category": "tech",
       "source": "OpenAI News",
-      "summary": "OpenAI推出新版ChatGPT for Financial Services，采用GPT-6.3 Astra模型，增强金融推理、搜索、公司筛选工具，并扩展金融数据覆盖。"
+      "summary": "OpenAI 宣布 ChatGPT for Financial Services 升级到 GPT-6.3 Astra：具备更强的金融推理能力、改进的金融搜索、公司筛选工具，以及扩展的金融数据集。"
     },
     {
       "sourceId": "openai-news",
@@ -629,7 +639,7 @@
       "publishedAt": "2026-12-22T12:00:00.000Z",
       "category": "tech",
       "source": "OpenAI News",
-      "summary": "OpenAI更新其安全案例方法，用于决定训练运行何时开始或暂停。文章解释团队如何评估对齐、遏制与监控。"
+      "summary": "OpenAI 更新其安全案例方法说明：安全案例用于决定何时启动或暂停训练任务，文中解释团队如何评估对齐、containment 隔离与 monitoring 监控。"
     },
     {
       "sourceId": "openai-news",
@@ -864,277 +874,6 @@
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "category": "tech",
       "source": "OpenAI News"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "publishedAt": "2026-12-22T14:02:46.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog",
-      "summary": "Google DeepMind发布内置安全监督智能体的早期评估，旨在为AI智能体提供实时安全监督能力。"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "excerpt": "",
-      "publishedAt": "2026-12-16T20:03:38.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "excerpt": "",
-      "publishedAt": "2026-12-16T16:00:35.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "excerpt": "",
-      "publishedAt": "2026-12-15T18:01:30.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "excerpt": "",
-      "publishedAt": "2026-12-15T17:53:30.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "excerpt": "",
-      "publishedAt": "2026-12-15T09:55:26.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Easing power grid congestion",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "excerpt": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "publishedAt": "2026-12-11T14:59:34.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Accurate, robust transcription for real-world audio",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "excerpt": "",
-      "publishedAt": "2026-12-10T17:06:40.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "excerpt": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "publishedAt": "2026-12-10T13:59:25.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "excerpt": "",
-      "publishedAt": "2026-12-08T14:20:38.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Introducing Gemini Helium",
-      "url": "https://deepmind.google/blog/introducing-gemini-helium/",
-      "excerpt": "",
-      "publishedAt": "2026-12-08T14:20:38.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "excerpt": "",
-      "publishedAt": "2026-12-01T17:01:46.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "publishedAt": "2026-12-01T16:58:29.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "excerpt": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "publishedAt": "2026-11-24T13:07:53.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "excerpt": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "publishedAt": "2026-11-23T16:59:40.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Introducing Gemini 4 Neon",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "excerpt": "",
-      "publishedAt": "2026-11-18T21:35:43.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-      "excerpt": "",
-      "publishedAt": "2026-11-18T21:35:43.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Genie 4 is now available",
-      "url": "https://deepmind.google/blog/genie-4-is-now-available/",
-      "excerpt": "",
-      "publishedAt": "2026-11-18T18:13:42.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Introducing Gemini 4 Hydrogen",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-      "excerpt": "",
-      "publishedAt": "2026-11-12T18:00:50.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-      "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-      "excerpt": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
-      "publishedAt": "2026-11-11T15:00:15.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Gemini 4 Carbon is now available",
-      "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-      "excerpt": "",
-      "publishedAt": "2026-11-10T16:03:47.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-      "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
-      "excerpt": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
-      "publishedAt": "2026-11-10T12:02:28.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Opening the datasets behind our AI weather models",
-      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-      "excerpt": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
-      "publishedAt": "2026-11-10T11:13:04.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-      "excerpt": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
-      "publishedAt": "2026-11-09T19:51:47.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-      "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
-      "excerpt": "",
-      "publishedAt": "2026-11-05T17:05:16.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Agentic cheminformatics with Google Antigravity",
-      "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
-      "excerpt": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
-      "publishedAt": "2026-11-03T17:01:49.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Speeding up planning decisions with AI",
-      "url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
-      "excerpt": "Google DeepMind and UK government work together to reduce planning assessment times",
-      "publishedAt": "2026-10-30T14:18:30.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Gemini 4 Carbon: Our next frontier model",
-      "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
-      "excerpt": "",
-      "publishedAt": "2026-10-28T17:00:58.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Genie 4: A new generation of world simulation",
-      "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
-      "excerpt": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
-      "publishedAt": "2026-10-27T16:01:38.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Beyond tree cover: mapping the world’s forest types",
-      "url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
-      "excerpt": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types.",
-      "publishedAt": "2026-10-22T14:30:24.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
     },
     {
       "sourceId": "huggingface-blog",
@@ -1408,14 +1147,25 @@
     },
     {
       "sourceId": "huggingface-papers",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "excerpt": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this l",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "meta": "👍 100",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers",
+      "summary": "提出RSIBench基准，评估AI代理能否通过递归自我改进（RSI）优化自身的外围框架（harness），如上下文、工具和反馈的使用方式。研究发现，代理能识别自身缺陷并改进，但需权衡性能与稳定性。该工作为近期实现RSI提供了可行路径。"
+    },
+    {
+      "sourceId": "huggingface-papers",
       "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
       "url": "https://huggingface.co/papers/2612.41291",
       "excerpt": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We ",
       "publishedAt": "2026-12-24T00:00:00.000Z",
-      "meta": "👍 88",
+      "meta": "👍 95",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "针对编码 Agent 将自然语言转为可玩 3D 游戏时，需求在多轮对话中新增、修改或撤销导致测试失效的问题，提出 3DGameAgentBench。该基准在多轮交互下动态评估 Agent 的最新实现是否仍满足历史与当前需求，避免仅测最新请求而漏检回归，为持续需求变更下的 Agent 编码能力评估提供方法。"
+      "summary": "提出3DGameAgentBench基准，用于评估编程代理在用户多轮对话中动态变更游戏需求（新增、修改或撤销需求）时的表现。该基准模拟真实开发场景，并设计评估方法避免测试最新需求时遗漏旧缺陷或因用户变更而错误惩罚代理。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1423,10 +1173,10 @@
       "url": "https://huggingface.co/papers/2612.31967",
       "excerpt": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capabil",
       "publishedAt": "2026-12-24T00:00:00.000Z",
-      "meta": "👍 76",
+      "meta": "👍 77",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "提出「组织化 AGI」愿景：类比人类组织依靠清晰角色、共享记忆与制度延续能力，主张 AI 从单自治 Agent 转向自我演化的组织体系。文章指出当前研究过度聚焦单体能力，缺乏持久协作结构，呼吁构建具备明确分工与共享状态的多 Agent 组织范式，以支持跨代际、可持续的自我改进。"
+      "summary": "提出“组织级AGI”概念，主张将AI研究从孤立的智能体转向持久的自进化组织，以角色分工、共享记忆和运行规则为核心，类比人类文明突破。探讨自主代理如何演化为能超越个体生命周期、持续积累和创新的集体系统。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1434,10 +1184,10 @@
       "url": "https://huggingface.co/papers/2612.32186",
       "excerpt": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls rem",
       "publishedAt": "2026-12-19T00:00:00.000Z",
-      "meta": "👍 71",
+      "meta": "👍 72",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "分析混合 LLM 中交替线性递归与 softmax attention 的长上下文推理问题。在淘汰历史 KV 但保留递归状态时，模型陷入严重重复循环，而纯 attention 对照模型表现正常。论文揭示保留 recurrent state 会破坏 attention sink 机制，为长上下文 KV 压缩与状态管理提供诊断视角。"
+      "summary": "发现混合LLM（线性循环与softmax注意力交替）在长期推理中，若淘汰历史KV条目而保留有效循环状态，会导致严重的重复循环生成。通过分析，提出ReSink方法调整状态保留策略，使混合模型避免退化，同时保持长上下文内存优势。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1448,7 +1198,7 @@
       "meta": "👍 47",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "提出 Multivac-RSI 通用递归自我改进平台，通过 Unified Loop 与 Unified Gate 连接改进算法与实验环境，使任意对象朝多样目标演化。该平台解耦算法与环境，实现可复用的自我改进闭环，并将改进过程内部化，推动 AI 系统自主优化其自身能力与方法。"
+      "summary": "提出Multivac-RSI平台，为通用递归自我改进提供统一循环与门控机制，作为改进算法与实验环境间的中介桥梁。支持任意对象向多样目标进化，通过统一循环迭代改进，门控控制改进方向与收敛，实现系统化、可复现的RSI实验。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1456,10 +1206,21 @@
       "url": "https://huggingface.co/papers/2612.39578",
       "excerpt": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste com",
       "publishedAt": "2026-12-23T00:00:00.000Z",
-      "meta": "👍 35",
+      "meta": "👍 36",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "提出 WorldVerse 生成式世界建模方法，将稀疏视图、连续轨迹与多路径统一为可遍历的连贯 3D 世界。相较于基于视图的模型无法保证轨迹平滑、轨迹视频模型浪费计算，该方法融合两者优势，从有限观测合成全局一致、支持任意视图组合的连续可交互世界。"
+      "summary": "提出WorldVerse，一种生成式世界模型，能从稀疏视图合成连贯3D世界，支持连续轨迹和多路径遍历。解决基于视图的模型轨迹不连续和基于轨迹的模型计算浪费问题，通过组合视角信息生成高质量、平滑的世界表示。"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "url": "https://huggingface.co/papers/2612.35524",
+      "excerpt": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open alm",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 31",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers",
+      "summary": "提出Omni-Agent框架，将多模态智能体扩展到126种模态（含医学影像、生理信号、雷达、3D扫描等），远超原生全模态模型的15种。利用编码代理灵活处理任意模态组合，通过统一接口和工具调用实现跨模态推理与任务执行。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1470,18 +1231,7 @@
       "meta": "👍 30",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "提出 RSI-Galaxy，通过演化、扩展与内部化三种机制持续改进通用 Agent 的 harness（提示、规划、工具、记忆与上下文工程）。该框架将 harness 本身作为优化对象，使长时程 LLM Agent 在复杂工具环境中获得更可靠的执行能力，支持自主规模化与能力内化。"
-    },
-    {
-      "sourceId": "huggingface-papers",
-      "title": "Omni-Agent: Harnessing Agents for Any Modality",
-      "url": "https://huggingface.co/papers/2612.35524",
-      "excerpt": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open alm",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "meta": "👍 30",
-      "category": "tech",
-      "source": "HuggingFace Trending Papers",
-      "summary": "提出 Omni-Agent，将编码 Agent 扩展到文本、图像、音频、视频之外的多模态数据，包括医学体数据、生理与地震信号、雷达、3D 扫描等。文章编制涵盖 126 种模态的目录，指出原生 omni-modal 模型仅覆盖其中 15 种，为统一处理任意模态的 Agent 研究提供基础框架。"
+      "summary": "提出RSI-Galaxy，让LLM代理通过递归自我改进进化、扩展并内化其外围框架（harness），即提示、规划、工具、记忆和上下文工程。代理能自主识别并改进自身缺陷，在复杂工具环境中提升长时任务可靠性。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1489,21 +1239,10 @@
       "url": "https://huggingface.co/papers/2612.38897",
       "excerpt": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response",
       "publishedAt": "2026-12-23T00:00:00.000Z",
-      "meta": "👍 28",
+      "meta": "👍 29",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "LLaVA-OneVision-2.5 面向计算机操作 Agent 与具身 AI，解决高帧率视觉感知中的密集编码与响应期间持续感知难题。该模型实现 codec-native、全帧率流式智能，可直接从视频感知运动并在关键瞬间回看，在编码效率与实时交互能力上显著优于传统多阶段管线。"
-    },
-    {
-      "sourceId": "huggingface-papers",
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "url": "https://huggingface.co/papers/2612.41450",
-      "excerpt": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this l",
-      "publishedAt": "2026-12-24T00:00:00.000Z",
-      "meta": "👍 22",
-      "category": "tech",
-      "source": "HuggingFace Trending Papers",
-      "summary": "提出 RSIBench，评估 AI Agent 能否改进自身 harness——即控制 LLM 如何调用上下文、工具与反馈的脚手架。该基准将 harness 演化视为递归自我改进近期可行路径，系统测量 Agent 在长时程任务中自主优化提示、工具编排与记忆管理的实际效果与稳定性。"
+      "summary": "提出LLaVA-OneVision-2.5，支持编解码器原生全帧率流式推理。通过高效编码密集视觉输入并实现响应期间的连续感知，适用于计算机使用代理和具身AI。能直接感知视频中的运动并以高帧率回顾关键时刻。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1514,7 +1253,7 @@
       "meta": "👍 22",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "研究 LLM post-training 是否诱导预训练中习得事实知识的遗忘。尽管 post-training 很少教授新事实，其对齐与长推理链训练可能影响既有知识召回。论文提出事实召回度量方法，实证分析 post-training 阶段对模型知识保留的影响，为训练阶段设计提供诊断依据。"
+      "summary": "系统评估LLM后训练（如对齐和长推理）是否导致预训练阶段事实知识遗忘。提出新的度量方法区分真正的遗忘与检索失败。发现后训练确实会导致部分事实回忆性能下降，且遗忘与训练数据和任务类型相关。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1525,7 +1264,7 @@
       "meta": "👍 15",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "提出 MoRA-World，一种融合视频生成与神经模拟的混合模拟器，为机器人学习提供可大规模并行数据采集与策略训练的环境。相比真实机器人受硬件成本与场景重置限制，该模拟器支持高频试错与策略评估，显著降低实验开销并提升训练效率。"
+      "summary": "提出MoRA-World，一种混合神经模拟器，结合视频生成与物理模拟，为机器人学习提供低成本、可并行训练和评估的虚拟环境。解决真实机器人硬件成本高、场景重置难的问题，支持大规模并行数据采集与策略训练。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1536,7 +1275,7 @@
       "meta": "👍 12",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "提出 Polyphase Looped Language Models，将语言模型视为隐变量模型，以循环作为归纳偏置对隐状态做推断。方法重复应用单一网络块于隐状态，使状态收敛于充分推断后再解码下一 token，在参数共享与循环计算方面提升模型效率与推理深度。"
+      "summary": "提出多相循环语言模型，将循环作为推理的归纳偏置：单层模块重复作用于潜在状态，使状态收敛。多相版本增加状态更新频率和计算步数，增强表达能力。实验证明其在推理和泛化上优于标准循环模型。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1547,7 +1286,18 @@
       "meta": "👍 11",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "提出 Big Agent is Watching You 侧信道实证研究，展示 AI 回复的节奏、智能家居设备状态等易被忽视的信号如何泄露部署信息与用户行为。该工作表明传统上需专门技术的侧信道攻击，如今可被大规模 AI Agent 直接利用，带来新的隐私与安全风险。"
+      "summary": "实证研究表明，AI代理可从不明显的侧信道（如电表读数、零食包装、AI回复节奏）提取用户隐私信息，且无需专业设备。展示代理能跨模态关联数据并推断用户行为，揭示隐私风险，呼吁设计防护措施。"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Nesterov Policy Optimization",
+      "url": "https://huggingface.co/papers/2612.41057",
+      "excerpt": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing ",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "meta": "👍 10",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers",
+      "summary": "提出Nesterov策略优化，用于LLM强化学习，应对异步回滚、策略陈旧和训练推理不匹配问题。结合Nesterov动量加速策略更新，在真实离策略训练中提升推理能力并保持稳定，优于标准PPO和GRPO。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1558,18 +1308,7 @@
       "meta": "👍 10",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "提出 Spatial Coding First Exam，评估视觉语言模型在度量空间中重建真实场景为可执行 3D 程序的原生空间编码能力。基准覆盖驾驶、室内与桌面场景，系统衡量 VLM 将视觉观测转化为精确几何与空间关系描述的水平，为 3D 程序生成提供统一评测标准。"
-    },
-    {
-      "sourceId": "huggingface-papers",
-      "title": "Nesterov Policy Optimization",
-      "url": "https://huggingface.co/papers/2612.41057",
-      "excerpt": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing ",
-      "publishedAt": "2026-12-24T00:00:00.000Z",
-      "meta": "👍 9",
-      "category": "tech",
-      "source": "HuggingFace Trending Papers",
-      "summary": "提出 Nesterov Policy Optimization，解决可验证奖励 RL 训练 LLM 时异步 rollout、策略陈旧与训练推理不一致导致的推进-稳定权衡问题。该方法借鉴 Nesterov 加速思想优化策略更新方向，在现实 off-policy 条件下同时提升推理能力与训练稳定性。"
+      "summary": "提出Spatial Coding First Exam基准，评估VLM在度量空间中的原生空间编码能力。测试VLM能否从驾驶、室内和桌面环境图像重建可执行3D程序，量化其在真实世界场景中的空间理解与重建准确度。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1577,10 +1316,32 @@
       "url": "https://huggingface.co/papers/2612.40502",
       "excerpt": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x int",
       "publishedAt": "2026-12-24T00:00:00.000Z",
+      "meta": "👍 9",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers",
+      "summary": "提出跨层共享KV缓存方法，将token的键和值压缩64-72倍至约2KB，并直接用于注意力计算。在Qwen3-4B上支持更多并发长上下文序列，解决KV缓存内存瓶颈，同时保持生成质量。"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+      "url": "https://huggingface.co/papers/2612.40097",
+      "excerpt": "LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to carry forward before it knows what will matter ne",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "meta": "👍 9",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers",
+      "summary": "研究LLM代理在任务交接时用自然语言传递工作状态的影响。提出框架分析代理应携带哪些信息，以平衡上下文负载与未来需求。实验表明，选择性地用语言描述状态可提高多步任务成功率并减少冗余。"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation",
+      "url": "https://huggingface.co/papers/2612.31909",
+      "excerpt": "Dark matter direct-detection experiments reconstruct rare particle interactions from faint optical signals. In the PandaX-4T detector, the transverse position of an interaction is encoded in a secondary-scintillation (S2) light pattern that is sparsely and irregularly sampled by 169 top-array photom",
+      "publishedAt": "2026-12-19T00:00:00.000Z",
       "meta": "👍 8",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "提出 2KB Token 方案，直接对所有层的共享 cross-layer KV cache 做注意力。该机制将单个 token 的键值压缩 64-72 倍，使 Qwen3-4B 在 24GB GPU 上可并发处理远超四路 32k 序列，突破长上下文推理的 KV cache 内存瓶颈。"
+      "summary": "提出BambooSR，一种物理感知隐式神经表示用于超分辨率重建暗物质探测器中稀疏采样的S2光斑。在PandaX-4T探测器数据上，该方法提升粒子相互作用横向位置的定位精度，增强暗物质探测灵敏度。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1591,18 +1352,18 @@
       "meta": "👍 8",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "提出 CADFlow，通过专业计算机辅助设计工作流评估多模态 Agent 完成生产任务的能力。基准考察多模态大模型能否可靠完成原本由人类专家执行的 CAD 流程，衡量其能力进步是否真正转化为对复杂专业工作流的可靠交付。"
+      "summary": "提出CADFlow基准，评估多模态LLM代理在专业CAD工作流中的能力，模拟真实生产力任务。测试代理能否完成从设计到文档的完整流程，发现当前代理在复杂CAD操作中可靠性有限，但为后续改进提供评测基础。"
     },
     {
       "sourceId": "huggingface-papers",
-      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
-      "url": "https://huggingface.co/papers/2612.40097",
-      "excerpt": "LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to carry forward before it knows what will matter ne",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "url": "https://huggingface.co/papers/2612.41432",
+      "excerpt": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped ",
       "publishedAt": "2026-12-24T00:00:00.000Z",
-      "meta": "👍 8",
+      "meta": "👍 7",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "研究 LLM Agent 交接（handoff）中自然语言如何重塑工作状态的传递。论文指出 Agent 即使完美理解过去，也须在不知未来何事重要时决定携带哪些状态，分析语言作为工作记忆载体在跨阶段协作中的选择机制与信息损失。"
+      "summary": "提出循环权重空间编程，让LLM将算法单步写入模型权重，然后循环Transformer按输入需求重复执行该块。该方法利用LLM理解算法但难以执行的优势，在长算法推理任务上显著提升准确率。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1612,25 +1373,13 @@
       "publishedAt": "2026-12-20T00:00:00.000Z",
       "meta": "👍 7",
       "category": "tech",
-      "source": "HuggingFace Trending Papers",
-      "summary": "提出 SingVL，统一多模态模型，解决通用多模态能力与局部感知、时序推理、扰动文本识别、领域知识应用等专项能力难以共存的问题。通过统一训练范式强化并整合各专项能力，使单一模型可同时利用多种细粒度多模态能力，避免多模型拼接的低效。"
+      "source": "HuggingFace Trending Papers"
     },
     {
       "sourceId": "huggingface-papers",
-      "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation",
-      "url": "https://huggingface.co/papers/2612.31909",
-      "excerpt": "Dark matter direct-detection experiments reconstruct rare particle interactions from faint optical signals. In the PandaX-4T detector, the transverse position of an interaction is encoded in a secondary-scintillation (S2) light pattern that is sparsely and irregularly sampled by 169 top-array photom",
-      "publishedAt": "2026-12-19T00:00:00.000Z",
-      "meta": "👍 6",
-      "category": "tech",
-      "source": "HuggingFace Trending Papers",
-      "summary": "提出 BambooSR，基于物理感知隐式神经表示对暗物质直接探测实验中的 S2 光学信号进行超分辨重建。针对 PandaX-4T 探测器中由 169 个顶部 PMT 稀疏不规则采样的次级闪烁光斑，该方法从微弱信号恢复横向相互作用位置，提升暗物质候选事件的空间分辨率。"
-    },
-    {
-      "sourceId": "huggingface-papers",
-      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-      "url": "https://huggingface.co/papers/2612.41432",
-      "excerpt": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped ",
+      "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
+      "url": "https://huggingface.co/papers/2612.40749",
+      "excerpt": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably improve reasoning a",
       "publishedAt": "2026-12-24T00:00:00.000Z",
       "meta": "👍 6",
       "category": "tech",
@@ -1658,11 +1407,11 @@
     },
     {
       "sourceId": "huggingface-papers",
-      "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
-      "url": "https://huggingface.co/papers/2612.40749",
-      "excerpt": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably improve reasoning a",
-      "publishedAt": "2026-12-24T00:00:00.000Z",
-      "meta": "👍 5",
+      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+      "url": "https://huggingface.co/papers/2612.39741",
+      "excerpt": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with v",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "meta": "👍 6",
       "category": "tech",
       "source": "HuggingFace Trending Papers"
     },
@@ -1672,17 +1421,17 @@
       "url": "https://huggingface.co/papers/2612.37946",
       "excerpt": "In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection. By exploiting inter-agent trust, prompt infection can lead to data exfiltration a",
       "publishedAt": "2026-12-22T00:00:00.000Z",
-      "meta": "👍 4",
+      "meta": "👍 5",
       "category": "tech",
       "source": "HuggingFace Trending Papers"
     },
     {
       "sourceId": "huggingface-papers",
-      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
-      "url": "https://huggingface.co/papers/2612.39741",
-      "excerpt": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with v",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "meta": "👍 4",
+      "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+      "url": "https://huggingface.co/papers/2612.41229",
+      "excerpt": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the science is unchanged",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "meta": "👍 3",
       "category": "tech",
       "source": "HuggingFace Trending Papers"
     },
@@ -1698,9 +1447,9 @@
     },
     {
       "sourceId": "huggingface-papers",
-      "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
-      "url": "https://huggingface.co/papers/2612.41229",
-      "excerpt": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the science is unchanged",
+      "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+      "url": "https://huggingface.co/papers/2612.41084",
+      "excerpt": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. However, their reliance o",
       "publishedAt": "2026-12-24T00:00:00.000Z",
       "meta": "👍 2",
       "category": "tech",
@@ -1717,16 +1466,6 @@
       "source": "HuggingFace Trending Papers"
     },
     {
-      "sourceId": "huggingface-papers",
-      "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026",
-      "url": "https://huggingface.co/papers/2612.28568",
-      "excerpt": "Public sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source, or as proof that the link came from a ChatGPT answer. We tested whether ChatGPT added the tag to the links it displayed in conditions fixed in advance, using clicks we made ourselv",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "meta": "👍 2",
-      "category": "tech",
-      "source": "HuggingFace Trending Papers"
-    },
-    {
       "sourceId": "tldr-ai",
       "title": "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️",
       "url": "https://tldr.tech/ai/2026-12-25",
@@ -1734,7 +1473,7 @@
       "publishedAt": "2026-12-25T00:00:00.000Z",
       "category": "tech",
       "source": "TLDR AI",
-      "summary": "今日AI速递：Grok 1.8模型细节公开；Anthropic与生物科技公司开展合作；写作工具Pangram发布4.2版本。"
+      "summary": "TLDR AI 2026年12月25日刊，标题涉及 Grok 1.8 细节、Anthropic 生物合作、Pangram 4.2。原文为日报汇总页，无摘要正文，仅呈现当日 AI 领域相关报道主题。"
     },
     {
       "sourceId": "tldr-ai",
@@ -1744,7 +1483,7 @@
       "publishedAt": "2026-12-24T00:00:00.000Z",
       "category": "tech",
       "source": "TLDR AI",
-      "summary": "今日AI速递：OpenAI发布声音生成工具；AI动画创作工具“Animating Worlds”亮相；研究探讨如何抑制AI的奖励寻求行为。"
+      "summary": "TLDR AI 2026年12月24日刊，标题涉及 OpenAI 声音生成、Animating Worlds 动画世界、以及奖励寻求行为的约束研究。日报汇总页，无摘要正文。"
     },
     {
       "sourceId": "tldr-ai",
@@ -1754,7 +1493,7 @@
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "category": "tech",
       "source": "TLDR AI",
-      "summary": "今日AI速递：METR发布Anthropic报告；Mistral发布Discovery模型；Devin上线iPhone；探讨智能体监管差距。"
+      "summary": "TLDR AI 2026年12月23日刊，标题涉及 METR 的 Anthropic 报告、Mistral Discovery、Devin 在 iPhone 上的应用以及代理监管差距。日报汇总页，无摘要正文。"
     },
     {
       "sourceId": "tldr-ai",
@@ -2187,7 +1926,7 @@
       "publishedAt": "2026-12-24T19:22:22.000Z",
       "category": "tech",
       "source": "Latent Space",
-      "summary": "Greptile CEO Daksh Gupta讨论AI代码审查工具。其客户甚至允许机器人自主合并拉取请求，开发者深知潜在风险。文章探讨AI辅助代码审查的未来及人类角色的转变。"
+      "summary": "Greptile CEO Daksh Gupta 讨论 AI 代码审查：该公司客户在其自身功能上线前就授予该机器人合并 Pull Request 的权限。文中探讨人类代码审查是否走向终结，提及团队内部已知该工具可能出错的情形。"
     },
     {
       "sourceId": "latent-space",
@@ -2197,7 +1936,7 @@
       "publishedAt": "2026-12-24T08:09:05.000Z",
       "category": "tech",
       "source": "Latent Space",
-      "summary": "报道OpenAI（EIM-1）、Anthropic及Thinking Machines三家实验室如何监督辅助构建下一代模型的AI智能体，聚焦智能体监管方法。"
+      "summary": "Latent Space AINews（2026年12月23日）汇总：讨论 OpenAI、Anthropic 与 Thinking Machines 三家实验室如何监督协助开发其下一代模型的 AI Agent，聚焦代理监管框架与差距。"
     },
     {
       "sourceId": "latent-space",
@@ -2207,7 +1946,7 @@
       "publishedAt": "2026-12-23T15:00:00.000Z",
       "category": "tech",
       "source": "Latent Space",
-      "summary": "OpenAI开发者体验负责人Vaibhav “VB” Srivastav接受采访，介绍智能体编程中三种新交互模式：持久模式、Skydive和Dots的最佳实践。"
+      "summary": "Latent Space 访谈 OpenAI 开发者体验负责人 Vaibhav Srivastav，介绍代理式编码中的三种新交互模式：Persistent Mode、Skydive 与 Dots 的最佳实践。"
     },
     {
       "sourceId": "latent-space",
@@ -2217,7 +1956,7 @@
       "publishedAt": "2026-12-23T07:44:11.000Z",
       "category": "tech",
       "source": "Latent Space",
-      "summary": "报道企业数据市场：一位创始人以2.5万美元出售其代码库，而OpenHands的最大客户之一则寻求购买整家公司，凸显数据资产价值。"
+      "summary": "Latent Space AINews（2026年12月22日）标题为『价值1亿美元的公司数据市场』：某创始人出售其代码库获2.5万美元；OpenHands 最大的客户之一希望获得整个公司。"
     },
     {
       "sourceId": "latent-space",
@@ -2371,7 +2110,7 @@
       "publishedAt": "2026-12-24T10:00:00.000Z",
       "category": "tech",
       "source": "MIT Tech Review AI",
-      "summary": "《麻省理工科技评论》书评探讨AI引发“未来冲击”。约翰斯·霍普金斯大学历史学教授Louis Hyman在海滩度假时，Anthropic的Claude正自动整理资料，凸显AI对社会与个人生活的深刻影响。"
+      "summary": "MIT科技评论书评：约翰·霍普金斯大学历史教授 Louis Hyman 于去年8月在马里兰州海边休假时，Anthropic 的 Claude 处理并整理出大量文件。文章探讨 AI 正给普通人带来极端的『未来冲击』，以及《AI Is Not the Future》相关反思。"
     },
     {
       "sourceId": "mit-tech-review-ai",
@@ -2381,7 +2120,7 @@
       "publishedAt": "2026-12-23T17:00:00.000Z",
       "category": "tech",
       "source": "MIT Tech Review AI",
-      "summary": "《麻省理工科技评论》公布美墨边境死亡事件调查数据。调查涉及先进监控技术，如今公开数据供外界分析，以查明边境人员死亡原因。"
+      "summary": "MIT科技评论公开其关于美墨边境死亡事件调查的数据，供他人分析与研究。该调查涉及为何在拥有美国最先进监控技术监视的边境地区仍有人员死亡。"
     },
     {
       "sourceId": "mit-tech-review-ai",
@@ -2391,7 +2130,7 @@
       "publishedAt": "2026-12-23T17:00:00.000Z",
       "category": "tech",
       "source": "MIT Tech Review AI",
-      "summary": "调查发现，联邦监控录像可能揭示美墨边境移民死亡真相，但地方调查人员无法获取。Armando Ramírez之子Edson于2022年徒步越境后死亡，验尸结果已出，但监控证据未获利用。"
+      "summary": "MIT科技评论调查：联邦监控视频本可揭示美墨边境死亡事件的真相及责任人，但当地调查人员无法获取。文中 Armeando Ramírez 之子 Edson 于2022年9月步行越境后死亡，圣地亚哥县法医未能取得相关证据。"
     },
     {
       "sourceId": "mit-tech-review-ai",
@@ -2400,7 +2139,8 @@
       "excerpt": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam perf",
       "publishedAt": "2026-12-22T10:00:00.000Z",
       "category": "tech",
-      "source": "MIT Tech Review AI"
+      "source": "MIT Tech Review AI",
+      "summary": "MIT科技评论回顾 AI 在科学研究中的进展：首台自主完成科研的机器人 Adam 拥有三条机械臂、离心机和载入科学知识的 AI，于2000年代中期用于研究酵母的未知特性。文章回答 AI 科研五大根本问题。"
     },
     {
       "sourceId": "mit-tech-review-ai",
@@ -2464,7 +2204,7 @@
       "publishedAt": "2026-12-25T08:04:38.000Z",
       "category": "finance",
       "source": "Bloomberg Markets",
-      "summary": "俄罗斯在克里米亚大桥遭乌克兰袭击受损后，重新开放汽车通行，但采用临时交通方案。此举旨在恢复克里米亚与俄罗斯本土之间的关键连接，同时确保安全通行。"
+      "summary": "俄罗斯在乌克兰袭击受损后，重新开放克里米亚大桥的汽车交通，目前实施临时通行安排。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -2474,7 +2214,7 @@
       "publishedAt": "2026-12-25T11:10:06.000Z",
       "category": "finance",
       "source": "Bloomberg Markets",
-      "summary": "伊朗长期战争曾预期将油价推高至每桶150美元以上，但实际并未发生。彭博市场分析师Javier Blas在播客中讨论油价为何未如预期飙升，以及通胀背景下的全球能源市场走向。"
+      "summary": "尽管伊朗长期战争预期将推高油价至每桶150美元以上，但油价并未如预期飙升。Javier Blas在播客中讨论原因。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -2484,7 +2224,7 @@
       "publishedAt": "2026-12-25T11:06:16.000Z",
       "category": "finance",
       "source": "Bloomberg Markets",
-      "summary": "中国央行警示债券市场风险，称将密切监控主要投资者的非理性交易。此前债市大涨将收益率推至历史新低，引发监管层不安，可能采取措施遏制过度投机。"
+      "summary": "中国央行在债券收益率创历史新低后警示债券市场风险，表示将密切监控主要投资者的非理性交易行为。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -2494,7 +2234,7 @@
       "publishedAt": "2026-12-25T10:41:03.000Z",
       "category": "finance",
       "source": "Bloomberg Markets",
-      "summary": "Shake Shack创始人Danny Meyer在播客中分享其在全球采购牛肉的经验，涵盖供应链管理、肉质标准及与不同地区供应商的合作细节，强调可持续采购和品质控制。"
+      "summary": "Shake Shack创始人Danny Meyer在播客中分享他如何在全球为餐厅采购牛肉，涵盖供应链选择与标准。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -2504,7 +2244,7 @@
       "publishedAt": "2026-12-25T10:26:54.000Z",
       "category": "finance",
       "source": "Bloomberg Markets",
-      "summary": "Danny Meyer在播客中探讨快餐店装饰设计的科学，从色彩选择到家具布局如何影响顾客体验。他以Shake Shack和麦当劳为例，分析设计如何服务于快速就餐需求，并提升品牌认知。"
+      "summary": "Danny Meyer在播客中讨论麦当劳餐厅装潢如何「为快餐精心设计」，分析色彩与家具布置背后的科学原理。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -2514,7 +2254,7 @@
       "publishedAt": "2026-12-25T10:20:18.000Z",
       "category": "finance",
       "source": "Bloomberg Markets",
-      "summary": "Danny Meyer透露，知名餐厅Eleven Madison Park曾入选世界50佳餐厅，但早前因财务困境，是靠Shake Shack的盈利才得以维持经营。他在播客中回顾这一经历及餐厅挽救过程。"
+      "summary": "Danny Meyer透露，多年前是Shake Shack的盈利让Eleven Madison Park得以维持运营，该餐厅曾入选世界50佳餐厅榜单。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -2524,7 +2264,7 @@
       "publishedAt": "2026-12-25T09:00:27.000Z",
       "category": "finance",
       "source": "Bloomberg Markets",
-      "summary": "Union Square Hospitality Group创始人Danny Meyer分享其构建餐厅品牌的经验，涵盖从品牌定位、顾客体验到连锁扩张的策略，强调以品质和一致性为核心打造持久品牌力。"
+      "summary": "Union Square Hospitality Group创始人Danny Meyer分享如何构建餐饮品牌，涵盖定位、扩张与消费者信任。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -2534,7 +2274,7 @@
       "publishedAt": "2026-12-25T09:00:00.000Z",
       "category": "finance",
       "source": "Bloomberg Markets",
-      "summary": "Danny Meyer回顾其1985年开设首家餐厅Union Square Cafe以来的40年历程，分享成功经验如Shake Shack，以及失败案例Tabla（一家前卫的印度高级餐厅），探讨餐饮品牌扩张的挑战与教训。"
+      "summary": "Danny Meyer回顾其四十年餐饮生涯，包括Shake Shack的成功与印度高级餐厅Tabla的失败，讲述扩张中的经验教训。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -2544,7 +2284,7 @@
       "publishedAt": "2026-12-25T05:08:12.000Z",
       "category": "finance",
       "source": "Bloomberg Markets",
-      "summary": "中国股市抹平了此前因当局罕见午间支持承诺所引发的涨幅，显示投资者对后续政策执行力度感到失望，市场情绪转弱，反弹势头未能持续。"
+      "summary": "中国股市回吐了自当局上月罕见午间承诺支持以来录得的全部涨幅，显示投资者对政策执行力度的失望。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -2561,87 +2301,6 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
       "excerpt": "Foreign investors this year are on track to buy the most Japanese stocks since 2013, and some strategists are expecting the trend to continue next year as the global AI rally loses momentum.",
       "publishedAt": "2026-12-24T23:31:33.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
-      "excerpt": "Emerging-market stocks and currencies advanced as the US and China agreed to extend their trade truce by six months, easing concerns over global commerce and lifting investor appetite for riskier assets.",
-      "publishedAt": "2026-12-24T10:31:09.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "Bloomberg News Now",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
-      "excerpt": "Bloomberg News Now -Wall Street Closes Higher on Christmas Eve -East Coast Braces for Heavy Rain and Strong Winds -High Winds Trigger Ground Stops and Flight Disruptions -US Signals Signing of Chip Export Bill Amid China Truce -Crude Oil and Diesel Prices Pull Back -Ukraine Reports Calm Start to Chr",
-      "publishedAt": "2026-12-24T20:00:49.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "Latest Oil Market News and Analysis for Dec. 24",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
-      "excerpt": "Oil wavered with Iran’s ongoing attacks on merchant shipping doing little to derail the flow of crude through the Strait of Hormuz.",
-      "publishedAt": "2026-12-23T23:10:41.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "Rare-Earth Stocks Rebound as Trump Vows to Sign Chip Curbs Bill",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
-      "excerpt": "Rare earth-related stocks reversed steep losses after President Donald Trump said he would sign legislation imposing new restrictions on advanced chip exports, renewing concerns over potential retaliation from China.",
-      "publishedAt": "2026-12-24T03:02:48.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "Strong, Unusually Warm Storm Lashes Northeastern US",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-24/strong-unusually-warm-storm-lashes-northeastern-us-video",
-      "excerpt": "A strong, unusually warm storm system is lashing the Northeastern US with rain and high winds on Christmas Eve, disrupting holiday air travel on one of the busiest days of the year. (Source: Bloomberg)",
-      "publishedAt": "2026-12-24T19:06:12.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
-      "excerpt": "Gold climbed as lower oil prices eased some inflation concerns, even as traders anticipated further Federal Reserve interest-rate hikes.",
-      "publishedAt": "2026-12-24T00:06:52.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "US Stocks Close Higher as Tech Recovery Rolls On: Markets Wrap",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
-      "excerpt": "The S&P 500 rose on Thursday to notch its first back-to-back weekly gains since early September, fueled in part by a continuing rebound in artificial intelligence stocks.",
-      "publishedAt": "2026-12-23T22:23:07.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades",
-      "excerpt": "Wall Street got a dose of holiday cheer this week after a harrowing few months in financial markets. Anyone counting on a more predictable 2027 might want to temper their expectations.",
-      "publishedAt": "2026-12-24T18:14:50.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "‘Dunesday’ Boosts Holiday Box Office",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-24/-dunesday-boosts-holiday-box-office-video",
-      "excerpt": "Hollywood’s box office has topped $10 billion for the first time since 2019, marking a major milestone in the industry’s comeback. \"Avengers: Doomsday\" and \"Dune: Part Three\" fueled the highest-grossing domestic weekend in Hollywood history. Daniel Loria, senior vice president at The Boxoffice Compa",
-      "publishedAt": "2026-12-24T17:54:07.000Z",
       "category": "finance",
       "source": "Bloomberg Markets"
     },
@@ -2827,13 +2486,23 @@
     },
     {
       "sourceId": "ft-companies",
+      "title": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
+      "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+      "excerpt": "Beijing’s commerce ministry responds to Donald Trump’s decision to sign curbs despite trade truce",
+      "publishedAt": "2026-12-25T18:18:55.000Z",
+      "category": "finance",
+      "source": "Financial Times",
+      "summary": "中国商务部警告，美国芯片出口管制将给全球供应链带来「巨大冲击」。此举是对特朗普在贸易休战期间仍签署限制措施的回应。"
+    },
+    {
+      "sourceId": "ft-companies",
       "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
       "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
       "excerpt": "The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI",
       "publishedAt": "2026-12-25T11:00:08.000Z",
       "category": "finance",
       "source": "Financial Times",
-      "summary": "亚马逊与AI代理Instinct合作，由后者推荐亚马逊产品，并正与Meta和OpenAI洽谈类似合作。此举虽可能威胁广告收入，但亚马逊仍积极布局AI购物助手，以提升购物体验。"
+      "summary": "亚马逊与AI代理公司Instinct合作推荐其产品，并洽谈与Meta及OpenAI的整合，尽管此举可能威胁其广告收入。"
     },
     {
       "sourceId": "ft-companies",
@@ -2842,8 +2511,7 @@
       "excerpt": "Financial institutions are under particularly intense fire amid soaring corporate cyber breaches because of the money they hold",
       "publishedAt": "2026-12-25T05:00:18.000Z",
       "category": "finance",
-      "source": "Financial Times",
-      "summary": "金融机构正面临AI辅助网络攻击的激增，因持有大量资金成为重点目标。网络安全专家称“黑客攻击已平民化”，AI技术降低了攻击门槛，导致企业数据泄露事件飙升，银行业务面临更大风险。"
+      "source": "Financial Times"
     },
     {
       "sourceId": "ft-companies",
@@ -2852,8 +2520,7 @@
       "excerpt": "Surveys show more are using generative AI tools for promotional materials — but customers increasingly do not like it",
       "publishedAt": "2026-12-25T05:00:18.000Z",
       "category": "finance",
-      "source": "Financial Times",
-      "summary": "调查显示，越来越多小企业使用生成式AI工具制作促销材料，但消费者对此类AI生成内容的好感度下降，可能影响品牌形象，小企业在采纳AI时需权衡效率与客户接受度。"
+      "source": "Financial Times"
     },
     {
       "sourceId": "ft-companies",
@@ -2906,15 +2573,6 @@
       "url": "https://www.ft.com/content/3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab?syn-25a6b1a6=1",
       "excerpt": "Prices at world’s most opulent destinations soar even as high-end fashion labels struggle with weaker demand",
       "publishedAt": "2026-12-25T05:00:09.000Z",
-      "category": "finance",
-      "source": "Financial Times"
-    },
-    {
-      "sourceId": "ft-companies",
-      "title": "Trump set to impose export controls on AI chips to China",
-      "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
-      "excerpt": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
-      "publishedAt": "2026-12-24T22:09:34.000Z",
       "category": "finance",
       "source": "Financial Times"
     },
@@ -3055,6 +2713,16 @@
     },
     {
       "sourceId": "bbc-business",
+      "title": "China warns of global economic chaos over US chip law",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "publishedAt": "2026-12-25T14:01:20.000Z",
+      "category": "finance",
+      "source": "BBC Business",
+      "summary": "中国警告美国芯片法案可能导致全球经济混乱。特朗普承认该法案「很可能引发大规模贸易战，甚至更糟」。"
+    },
+    {
+      "sourceId": "bbc-business",
       "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
       "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
       "excerpt": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
@@ -3091,15 +2759,6 @@
     },
     {
       "sourceId": "bbc-business",
-      "title": "Giant airship company goes into administration",
-      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-      "excerpt": "The company says it has been unable to secure the necessary funding to take it into production.",
-      "publishedAt": "2026-12-24T13:34:28.000Z",
-      "category": "finance",
-      "source": "BBC Business"
-    },
-    {
-      "sourceId": "bbc-business",
       "title": "Pet owners given more information on vet costs as reforms kick in",
       "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
       "excerpt": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
@@ -3113,6 +2772,15 @@
       "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
       "excerpt": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
       "publishedAt": "2026-12-24T03:20:17.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Giant airship company goes into administration",
+      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "The company says it has been unable to secure the necessary funding to take it into production.",
+      "publishedAt": "2026-12-24T13:34:28.000Z",
       "category": "finance",
       "source": "BBC Business"
     },
@@ -3284,15 +2952,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
       "excerpt": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
       "publishedAt": "2026-12-21T05:59:06.000Z",
-      "category": "finance",
-      "source": "BBC Business"
-    },
-    {
-      "sourceId": "bbc-business",
-      "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "excerpt": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-      "publishedAt": "2026-12-20T00:40:33.000Z",
       "category": "finance",
       "source": "BBC Business"
     },
@@ -3595,21 +3254,13 @@
     },
     {
       "sourceId": "bbc-world",
-      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
-      "publishedAt": "2026-12-25T13:03:48.000Z",
+      "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+      "publishedAt": "2026-12-25T21:14:34.000Z",
       "category": "politics",
-      "source": "BBC World"
-    },
-    {
-      "sourceId": "bbc-world",
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-      "publishedAt": "2026-12-24T20:56:02.000Z",
-      "category": "politics",
-      "source": "BBC World"
+      "source": "BBC World",
+      "summary": "俄乌圣诞停火结束，未有重大袭击报告。此次为美国本月促成的三次停火之一，另两次涉及新年及东正教圣诞节。"
     },
     {
       "sourceId": "bbc-world",
@@ -3622,13 +3273,13 @@
     },
     {
       "sourceId": "bbc-world",
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "excerpt": "The northeast has been hardest hit, and about 1,500 flights are delayed and 350 others cancelled so far.",
-      "publishedAt": "2026-12-25T16:19:14.000Z",
+      "excerpt": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+      "publishedAt": "2026-12-25T21:15:05.000Z",
       "category": "politics",
       "source": "BBC World",
-      "summary": "美国风暴天气已导致逾20万户断电，东北部受灾最重，约1500架次航班延误，350架次取消，圣诞出行受到严重影响。"
+      "summary": "美国风暴导致东北部受灾最重，数千户断电，超过2700架次航班延误、400架次取消，圣诞出行受阻。"
     },
     {
       "sourceId": "bbc-world",
@@ -3637,8 +3288,17 @@
       "excerpt": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
       "publishedAt": "2026-12-25T16:09:00.000Z",
       "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+      "publishedAt": "2026-12-25T19:26:38.000Z",
+      "category": "politics",
       "source": "BBC World",
-      "summary": "教皇利奥在圣诞祝福中为乌克兰、加沙和苏丹的儿童祈祷，并提及持续冲突的黑暗，以及孤独者和无家可归者的处境。"
+      "summary": "南非33岁健身网红及真人秀明星斯巴赫尔·姆皮萨内被发现死于约翰内斯堡，警方称其被刺伤。"
     },
     {
       "sourceId": "bbc-world",
@@ -3660,10 +3320,10 @@
     },
     {
       "sourceId": "bbc-world",
-      "title": "Belgium's king uses Christmas message to call for end to political crisis",
-      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-      "excerpt": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-      "publishedAt": "2026-12-24T16:58:08.000Z",
+      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+      "publishedAt": "2026-12-24T23:14:26.000Z",
       "category": "politics",
       "source": "BBC World"
     },
@@ -3678,19 +3338,19 @@
     },
     {
       "sourceId": "bbc-world",
-      "title": "DR Congo floods kill at least 115 in Kinshasa",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-      "publishedAt": "2026-12-24T23:14:26.000Z",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "publishedAt": "2026-12-24T16:40:54.000Z",
       "category": "politics",
       "source": "BBC World"
     },
     {
       "sourceId": "bbc-world",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "publishedAt": "2026-12-24T16:40:54.000Z",
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+      "excerpt": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+      "publishedAt": "2026-12-24T16:58:08.000Z",
       "category": "politics",
       "source": "BBC World"
     },
@@ -3718,42 +3378,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
       "excerpt": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
       "publishedAt": "2026-12-24T15:31:12.000Z",
-      "category": "politics",
-      "source": "BBC World"
-    },
-    {
-      "sourceId": "bbc-world",
-      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-      "excerpt": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
-      "publishedAt": "2026-12-24T12:35:23.000Z",
-      "category": "politics",
-      "source": "BBC World"
-    },
-    {
-      "sourceId": "bbc-world",
-      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
-      "publishedAt": "2026-12-24T04:06:39.000Z",
-      "category": "politics",
-      "source": "BBC World"
-    },
-    {
-      "sourceId": "bbc-world",
-      "title": "US and China agree to extend trade truce by six months",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "excerpt": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "publishedAt": "2026-12-24T14:25:11.000Z",
-      "category": "politics",
-      "source": "BBC World"
-    },
-    {
-      "sourceId": "bbc-world",
-      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-      "excerpt": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-      "publishedAt": "2026-12-24T03:20:17.000Z",
       "category": "politics",
       "source": "BBC World"
     },
@@ -3795,22 +3419,12 @@
     },
     {
       "sourceId": "bbc-world",
-      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
-      "publishedAt": "2026-12-23T19:55:03.000Z",
-      "category": "politics",
-      "source": "BBC World"
-    },
-    {
-      "sourceId": "bbc-world",
       "title": "Why are tensions high between the US and Cuba right now?",
       "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
       "excerpt": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
       "publishedAt": "2026-12-25T14:55:53.000Z",
       "category": "politics",
-      "source": "BBC World",
-      "summary": "美国对古巴实施的一系列经济制裁，以及特朗普政府不断升级的军事行动威胁，已将美古紧张关系推至新高。"
+      "source": "BBC World"
     },
     {
       "sourceId": "bbc-world",
@@ -3823,10 +3437,10 @@
     },
     {
       "sourceId": "bbc-world",
-      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-      "excerpt": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
-      "publishedAt": "2026-12-23T00:36:26.000Z",
+      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
+      "publishedAt": "2026-12-25T00:02:53.000Z",
       "category": "politics",
       "source": "BBC World"
     },
@@ -3836,6 +3450,15 @@
       "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
       "excerpt": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
       "publishedAt": "2026-12-23T22:54:43.000Z",
+      "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
+      "publishedAt": "2026-12-23T19:55:03.000Z",
       "category": "politics",
       "source": "BBC World"
     },
@@ -4026,8 +3649,7 @@
       "excerpt": "Pontiff decries civilian suffering in Ukraine, Sudan and Gaza and ‘grave violations of international humanitarian law’ Pope Leo has lamented the “darkness of wars” while reiterating warnings over the risks associated with artificial intelligence during his traditional Christmas message. Leo addresse",
       "publishedAt": "2026-12-25T14:57:53.000Z",
       "category": "politics",
-      "source": "The Guardian",
-      "summary": "教皇利奥在圣诞文告中哀叹“战争的黑暗”，谴责乌克兰、苏丹和加沙平民的苦难及“严重违反国际人道法”的行为，并重申对人工智能风险的警告。"
+      "source": "The Guardian"
     },
     {
       "sourceId": "guardian-world",
@@ -4112,6 +3734,25 @@
     },
     {
       "sourceId": "nyt-world",
+      "title": "King Charles Warns of A.I. Dangers in Christmas Address",
+      "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+      "excerpt": "The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”",
+      "publishedAt": "2026-12-25T19:26:08.000Z",
+      "category": "politics",
+      "source": "NYT World",
+      "summary": "英国国王查尔斯在八分钟圣诞讲话中警告人工智能危险，称技术不应“遮蔽人性中最明亮的火焰”。"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+      "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+      "excerpt": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
+      "publishedAt": "2026-12-25T17:47:16.000Z",
+      "category": "politics",
+      "source": "NYT World"
+    },
+    {
+      "sourceId": "nyt-world",
       "title": "The Priest Who Became a D.J.",
       "url": "https://www.nytimes.com/2026/12/25/world/europe/priest-dj.html",
       "excerpt": "On Saturday night, the Rev. Guilherme Guimarães Peixoto is often moving the dance floor. On Sunday morning, he’s in the pulpit.",
@@ -4144,8 +3785,7 @@
       "excerpt": "During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence.",
       "publishedAt": "2026-12-25T15:50:06.000Z",
       "category": "politics",
-      "source": "NYT World",
-      "summary": "教皇利奥十四世在梵蒂冈圣诞弥撒中呼吁人类“重新发现生命的意义”，特别强调战区儿童的困境，并就人工智能发出警告。"
+      "source": "NYT World"
     },
     {
       "sourceId": "nyt-world",
@@ -4221,41 +3861,12 @@
     },
     {
       "sourceId": "nyt-world",
-      "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
-      "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
-      "excerpt": "Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.",
-      "publishedAt": "2026-12-24T23:06:11.000Z",
-      "category": "politics",
-      "source": "NYT World"
-    },
-    {
-      "sourceId": "nyt-world",
-      "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
-      "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
-      "excerpt": "There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.",
-      "publishedAt": "2026-12-24T17:44:40.000Z",
-      "category": "politics",
-      "source": "NYT World"
-    },
-    {
-      "sourceId": "nyt-world",
-      "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
-      "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
-      "excerpt": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
-      "publishedAt": "2026-12-25T16:17:26.000Z",
-      "category": "politics",
-      "source": "NYT World",
-      "summary": "芬兰总统斯图布表示，该国击落的目标“很可能”是一枚俄罗斯巡航导弹，但不认为系蓄意攻击。事件并非俄乌战争首次外溢至他国。"
-    },
-    {
-      "sourceId": "nyt-world",
       "title": "Photos: Christmas Celebrations Around the World",
       "url": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
       "excerpt": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
       "publishedAt": "2026-12-25T15:09:59.000Z",
       "category": "politics",
-      "source": "NYT World",
-      "summary": "全球各地以弥撒、守夜、聚会和圣诞老人活动庆祝圣诞节，本文收录了多国庆祝场景的照片。"
+      "source": "NYT World"
     },
     {
       "sourceId": "nyt-world",
@@ -4281,6 +3892,15 @@
       "url": "https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html",
       "excerpt": "Fracking wastewater, progression on fusion, corporate America’s broken climate pledges, and more news.",
       "publishedAt": "2026-12-24T17:27:07.000Z",
+      "category": "politics",
+      "source": "NYT World"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
+      "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
+      "excerpt": "There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.",
+      "publishedAt": "2026-12-24T17:44:40.000Z",
       "category": "politics",
       "source": "NYT World"
     },
@@ -4317,6 +3937,15 @@
       "url": "https://www.nytimes.com/2026/12/24/world/mosaic-aristotle-alexander-the-great-school.html",
       "excerpt": "The ancient artwork, depicting a garden of paradise, adorned the school in northern Greece where Aristotle is said to have tutored the boy who became Alexander the Great.",
       "publishedAt": "2026-12-24T10:03:23.000Z",
+      "category": "politics",
+      "source": "NYT World"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+      "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+      "excerpt": "Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.",
+      "publishedAt": "2026-12-24T23:06:11.000Z",
       "category": "politics",
       "source": "NYT World"
     },
@@ -4375,15 +4004,6 @@
       "source": "NYT World"
     },
     {
-      "sourceId": "nyt-world",
-      "title": "Kazuo Odachi, Kamikaze Pilot Who Survived World War II, Dies at 99",
-      "url": "https://www.nytimes.com/2026/12/23/world/asia/kazuo-odachi-dead.html",
-      "excerpt": "As a teenager, he flew seven missions for Japan toward the end of the war. He later wrote a memoir about his “appointment with annihilation.”",
-      "publishedAt": "2026-12-23T16:31:44.000Z",
-      "category": "politics",
-      "source": "NYT World"
-    },
-    {
       "sourceId": "npr-world",
       "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
       "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
@@ -4421,9 +4041,9 @@
     },
     {
       "sourceId": "npr-world",
-      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+      "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
       "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-      "excerpt": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
+      "excerpt": "The ceasefire was scheduled to run from Wednesday to Friday, Christmas Day. Two more 48-hour ceasefires are planned for New Year's and Orthodox Christmas.",
       "publishedAt": "2026-12-24T14:40:34.000Z",
       "category": "politics",
       "source": "NPR World"
@@ -4480,8 +4100,7 @@
       "excerpt": "据《纽约时报》报道，美国情报机构近期在检查一批伊朗无人机时，发现内部装载有NVIDIA的Jetson Thor等芯片。",
       "publishedAt": "2026-12-25T15:07:00.000Z",
       "category": "politics",
-      "source": "DW 中文",
-      "summary": "据《纽约时报》报道，美国情报机构在检查一批伊朗无人机时，发现内部装载有NVIDIA的Jetson Thor等芯片。"
+      "source": "DW 中文"
     },
     {
       "sourceId": "dw-chinese",
@@ -4746,13 +4365,130 @@
     },
     {
       "sourceId": "aljazeera",
+      "title": "UK homeless remain on streets despite PM’s festive pledge",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
+      "excerpt": "People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.",
+      "publishedAt": "2026-12-25T20:56:10.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "尽管英国首相安迪·伯纳姆承诺在圣诞节前为露宿者提供出路，但英国仍有露宿街头者，承诺未完全兑现。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
+      "excerpt": "Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.",
+      "publishedAt": "2026-12-25T20:51:52.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "圣诞礼物为刚果民主共和国东部接受埃博拉治疗的儿童带来欢乐。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+      "excerpt": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
+      "publishedAt": "2026-12-25T20:18:38.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "圣诞停火为乌克兰主要城市带来短暂平静，停火结束后，乌克兰人担忧攻击可能再次发生。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+      "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+      "excerpt": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
+      "publishedAt": "2026-12-25T20:12:52.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "特朗普再次威胁伊朗，分析2027年战争前景：外交或取得突破、全球能源贸易或受更多负面影响。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+      "excerpt": "CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.",
+      "publishedAt": "2026-12-25T19:45:43.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "巴基斯坦关闭半岛电视台驻伊斯兰堡记者站，监控录像显示安全人员参与关闭行动。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Israeli strikes leave widespread destruction across Gaza",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+      "excerpt": "Israeli strikes leave widespread destruction across Gaza",
+      "publishedAt": "2026-12-25T19:15:44.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "以色列空袭造成加沙地带广泛破坏。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+      "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
+      "excerpt": "US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.",
+      "publishedAt": "2026-12-25T19:12:43.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "特朗普发表圣诞祝福，同时抨击罪犯和移民，宣扬其政府在犯罪和驱逐方面的政绩，淡化共和党中期选举失利。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
+      "excerpt": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+      "publishedAt": "2026-12-25T18:45:31.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "耶路撒冷每日新闻：一名74岁巴勒斯坦妇女在以色列基地遭袭击。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+      "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+      "excerpt": "Authorities had previously tightened controls for international media outlets.",
+      "publishedAt": "2026-12-25T18:23:08.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "半岛电视台强烈谴责巴基斯坦关闭其伊斯兰堡记者站的决定，当局此前已加强对国际媒体的管控。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "How is Iran exporting oil despite the US naval blockade?",
+      "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
+      "excerpt": "US asserts naval blockade halts Iran's crude exports, while Tehran explores unofficial routes and diversifies exports.",
+      "publishedAt": "2026-12-25T18:18:20.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "美国声称海军封锁已阻止伊朗原油出口，但德黑兰正探索非官方渠道并实现出口多元化。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Stampede at Nigeria Christmas charity event kills 19",
+      "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+      "excerpt": "Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity.",
+      "publishedAt": "2026-12-25T17:57:12.000Z",
+      "category": "politics",
+      "source": "Al Jazeera"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
+      "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+      "excerpt": "Houthi media report two dead in the Ras Isa attack as thousands of families flee fighting in southwestern Yemen.",
+      "publishedAt": "2026-12-25T17:51:58.000Z",
+      "category": "politics",
+      "source": "Al Jazeera"
+    },
+    {
+      "sourceId": "aljazeera",
       "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
       "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
       "excerpt": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.",
       "publishedAt": "2026-12-25T16:09:27.000Z",
       "category": "politics",
-      "source": "Al Jazeera",
-      "summary": "韩国当局正调查一起疑似AI黑客攻击造成的大型数据泄露，涉及86万名旅客的姓名、出生日期和护照信息。"
+      "source": "Al Jazeera"
     },
     {
       "sourceId": "aljazeera",
@@ -4761,8 +4497,7 @@
       "excerpt": "From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.",
       "publishedAt": "2026-12-25T15:11:51.000Z",
       "category": "politics",
-      "source": "Al Jazeera",
-      "summary": "分析指出，欧洲极右翼正将圣诞颂歌、耶稣诞生场景等基督教符号转化为政治标识，以此宣称“拯救圣诞节”，但其意图引发争议。"
+      "source": "Al Jazeera"
     },
     {
       "sourceId": "aljazeera",
@@ -4771,8 +4506,7 @@
       "excerpt": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
       "publishedAt": "2026-12-25T15:10:00.000Z",
       "category": "politics",
-      "source": "Al Jazeera",
-      "summary": "芬兰召见俄罗斯大使，总统称无证据表明该国被蓄意作为目标。此前芬兰表示其很可能击落了一枚携带武器的俄制巡航导弹。"
+      "source": "Al Jazeera"
     },
     {
       "sourceId": "aljazeera",
@@ -4781,8 +4515,7 @@
       "excerpt": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
       "publishedAt": "2026-12-25T15:02:20.000Z",
       "category": "politics",
-      "source": "Al Jazeera",
-      "summary": "北京警告称，美国出口管制法案可能给国际产业和供应链带来“混乱”，呼吁美方不要签署该法案。"
+      "source": "Al Jazeera"
     },
     {
       "sourceId": "aljazeera",
@@ -4791,8 +4524,7 @@
       "excerpt": "The pope also decries the threat of AI and people's 'thirst for profit and success' instead of building together.",
       "publishedAt": "2026-12-25T14:29:32.000Z",
       "category": "politics",
-      "source": "Al Jazeera",
-      "summary": "教皇利奥在圣诞祝福中哀叹加沙、苏丹、乌克兰的苦难，同时批评人工智能威胁及人们“对利润和成功的渴望”而非共同建设。"
+      "source": "Al Jazeera"
     },
     {
       "sourceId": "aljazeera",
@@ -4801,8 +4533,7 @@
       "excerpt": "China launches remote-sensing satellites",
       "publishedAt": "2026-12-25T14:28:11.000Z",
       "category": "politics",
-      "source": "Al Jazeera",
-      "summary": "中国成功发射了多颗遥感卫星。"
+      "source": "Al Jazeera"
     },
     {
       "sourceId": "aljazeera",
@@ -4811,8 +4542,7 @@
       "excerpt": "A wrong phone call in 1955 sparked NORAD’s Christmas tradition of tracking Santa that continues to this day.",
       "publishedAt": "2026-12-25T14:15:09.000Z",
       "category": "politics",
-      "source": "Al Jazeera",
-      "summary": "1955年一次拨错电话引发了北美防空司令部追踪圣诞老人的圣诞传统，并延续至今。"
+      "source": "Al Jazeera"
     },
     {
       "sourceId": "aljazeera",
@@ -4869,112 +4599,14 @@
       "source": "Al Jazeera"
     },
     {
-      "sourceId": "aljazeera",
-      "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
-      "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
-      "excerpt": "Police say 51 Russians, including three this month, associated with $13bn Rooppur nuclear project have died since 2017.",
-      "publishedAt": "2026-12-25T11:17:31.000Z",
+      "sourceId": "the-diplomat",
+      "title": "What Did Thailand’s War on Cambodian Scams Achieve?",
+      "url": "https://thediplomat.com/2026/12/what-did-thailands-war-on-cambodian-scams-achieve/",
+      "excerpt": "Thailand’s brief 2025 war and continued occupation of Cambodian border scam compounds have failed to curtail cyberscams as the industry adapts.",
+      "publishedAt": "2026-12-26T01:11:00.000Z",
       "category": "politics",
-      "source": "Al Jazeera"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
-      "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
-      "excerpt": "Tensions mount as authorities reinforce border security over possible return of ousted PM from India.",
-      "publishedAt": "2026-12-25T10:48:41.000Z",
-      "category": "politics",
-      "source": "Al Jazeera"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
-      "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
-      "excerpt": "A viral photo of Israeli border police officers with a slumped Palestinian woman renews scrutiny of abusive posts.",
-      "publishedAt": "2026-12-25T10:37:24.000Z",
-      "category": "politics",
-      "source": "Al Jazeera"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
-      "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
-      "excerpt": "Sudan's army says it thwarted an RSF cross-border attack near the Ethiopian border, escalating tensions in the region.",
-      "publishedAt": "2026-12-25T10:04:12.000Z",
-      "category": "politics",
-      "source": "Al Jazeera"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "Israel finds its military most likely killed captive soldier in Gaza",
-      "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
-      "excerpt": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
-      "publishedAt": "2026-12-25T09:54:06.000Z",
-      "category": "politics",
-      "source": "Al Jazeera"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "The language of Jesus, on the lips of Syria’s children",
-      "url": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
-      "excerpt": "In Syria's mountains, Christians and Muslims are striving to keep their shared language alive.",
-      "publishedAt": "2026-12-25T09:28:42.000Z",
-      "category": "politics",
-      "source": "Al Jazeera"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "Syrians celebrate Christmas amid instability",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
-      "excerpt": "Christian Syrians celebrate Christmas in Damascus, hoping for peace and stability",
-      "publishedAt": "2026-12-25T09:00:52.000Z",
-      "category": "politics",
-      "source": "Al Jazeera"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-      "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-      "excerpt": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.",
-      "publishedAt": "2026-12-25T08:54:51.000Z",
-      "category": "politics",
-      "source": "Al Jazeera"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
-      "excerpt": "Pope Leo XIV delivered a message of hope and peace during Christmas Eve Mass",
-      "publishedAt": "2026-12-25T08:49:21.000Z",
-      "category": "politics",
-      "source": "Al Jazeera"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "A Christmas of grief for Venezuela families six months after earthquake",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
-      "excerpt": "Six months after deadly earthquakes, Venezuelan families returned to the ruins on Christmas Eve to remember loved ones.",
-      "publishedAt": "2026-12-25T08:46:24.000Z",
-      "category": "politics",
-      "source": "Al Jazeera"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
-      "url": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
-      "excerpt": "The IMF’s punitive lending fees deepen austerity, harm public services and fuel repression in indebted countries.",
-      "publishedAt": "2026-12-25T08:15:01.000Z",
-      "category": "politics",
-      "source": "Al Jazeera"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "Christmas is becoming a luxury for too many Africans",
-      "url": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
-      "excerpt": "Despite economic growth, African families are struggling to put food on the table and reunite with loved ones.",
-      "publishedAt": "2026-12-25T08:06:18.000Z",
-      "category": "politics",
-      "source": "Al Jazeera"
+      "source": "The Diplomat",
+      "summary": "泰国2025年对柬埔寨边境诈骗园区的短暂军事行动及持续占领，未能有效遏制网络诈骗，诈骗行业已适应并调整运作方式。"
     },
     {
       "sourceId": "the-diplomat",
@@ -5234,15 +4866,6 @@
       "url": "https://thediplomat.com/2026/12/tragedy-in-chinakuri-coal-mine-exposes-injustices-already-shaping-indias-energy-transition/",
       "excerpt": "Abroad, India is pushing for a slow transition away from fossil fuels. At home, it is rapidly privatizing coal mining operations, deepening the vulnerabilities of workers.",
       "publishedAt": "2026-12-21T04:09:00.000Z",
-      "category": "politics",
-      "source": "The Diplomat"
-    },
-    {
-      "sourceId": "the-diplomat",
-      "title": "Cricket: The New Theater of the India-Pakistan Proxy War",
-      "url": "https://thediplomat.com/2026/12/cricket-the-new-theater-of-the-india-pakistan-proxy-war/",
-      "excerpt": "Is the defection of foreign cricketers from the Indian Premier League to the Pakistan Super League an unprovoked Pakistani “aggression” to dent India’s supremacy in T20 cricket?",
-      "publishedAt": "2026-12-21T03:59:00.000Z",
       "category": "politics",
       "source": "The Diplomat"
     }

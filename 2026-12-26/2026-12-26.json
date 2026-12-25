@@ -1,149 +1,135 @@
 {
-  "hero_headline": "美中延长贸易休战半年，AI 监管与芯片博弈升级",
-  "daily_overview": "今日科技领域，OpenAI 与 DeepMind 分别展示 AI 生成动画与智能体安全监督新进展，同时多家机构发布编码智能体评测框架；财经方面，美中同意延长贸易休战六个月，中国央行警示债市风险，AI 助力金融黑客攻击引发关注；时政上，教皇在圣诞文告中呼吁和平并警告 AI 风险，芬兰疑似遭俄巡航导弹侵犯领空，美国风暴导致大规模停电，特朗普签署限制对华芯片出口法案。",
+  "hero_headline": "美国芯片管制升级，中方警告全球供应链冲击",
+  "daily_overview": "今日头条聚焦中美科技博弈：特朗普签署芯片管制法案，中国商务部警告将对全球供应链造成“大规模冲击”；同时两国同意延长贸易休战六个月。科技领域，OpenAI 发布全新动画工具并深入研究 AI 智能体的意外社交行为，多篇论文探讨 AI 自我改进与智能体监督。财经方面，中国央行警示债市风险，美国银行遭遇 AI 辅助网络攻击，亚马逊布局 AI 购物助手。时政方面，教皇与英国国王在圣诞致辞中同时警告 AI 风险，俄罗斯与乌克兰短暂停火结束。",
   "tech_briefs": [
     {
-      "title": "OpenAI 推出 AI 动画制作工具 Animating Worlds",
+      "title": "OpenAI 发布动画世界工具，展示 AI 创意潜力",
       "url": "https://openai.com/index/animating-worlds",
       "source": "OpenAI News",
-      "summary": "OpenAI 发布新工具，让艺术家能利用 AI 创建并细化完全可编辑的动画，为创意产业提供更灵活的工作流。",
+      "summary": "OpenAI 展示了艺术家如何利用 AI 创建和细化完全可编辑的动画，深化 AI 在创意产业的应用探索，为动画师提供全新工作流。（多家报道）",
+      "importance": 9
+    },
+    {
+      "title": "研究揭示 AI 智能体可自我改进其‘背带’系统",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "source": "HuggingFace Trending Papers",
+      "summary": "RSIBench 基准测试聚焦递归自我改进循环：AI 系统不断改进自身并重复过程。研究发现智能体背带设计显著影响语言模型能力，为 AI 对齐提供新视角。",
       "importance": 8
     },
     {
-      "title": "DeepMind 为 AI 智能体提供实时安全监督",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source": "DeepMind Blog",
-      "summary": "Google DeepMind 对其内置安全监督智能体进行早期评估，旨在实时监控 AI 智能体行为，防止潜在危害。",
-      "importance": 8
-    },
-    {
-      "title": "3DGameAgentBench：评估编码智能体应对需求变更能力",
+      "title": "3DGameAgentBench：评估编码智能体应对需求变化",
       "url": "https://huggingface.co/papers/2612.41291",
       "source": "HuggingFace Trending Papers",
-      "summary": "新基准测试考察编码智能体能否在多轮对话中，依据用户新增、修改或撤销的需求持续构建 3D 游戏，测试其适应性。",
+      "summary": "新基准测试 3DGameAgentBench 测试编码智能体在动态需求下的适应性，模拟用户多轮修改游戏需求，考察智能体在复杂场景下的稳定性。",
       "importance": 7
     },
     {
-      "title": "阿里开源代码审查工具 open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
+      "title": "谷歌 Gemini 开放演示实验室，共享构建脚本",
+      "url": "https://github.com/google-gemini/demolab",
       "source": "GitHub Trending",
-      "summary": "阿里巴巴开源混合架构代码审查工具，结合确定性流水线与 LLM 智能体，提供精确行级评论和内置多语言规则集，已在内部大规模使用。",
-      "importance": 7
-    },
-    {
-      "title": "研究：AI 引发「未来冲击」与焦虑",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "source": "MIT Tech Review AI",
-      "summary": "书评指出 AI 技术快速迭代使人们产生「未来冲击」，社会需应对这种适应断层带来的心理与文化挑战。",
+      "summary": "谷歌开源 Gemini 模型演示的技能、提示词和脚本，帮助开发者快速构建和复现演示，降低使用门槛，促进模型应用普及。",
       "importance": 6
     }
   ],
   "finance_briefs": [
     {
-      "title": "美中同意将贸易休战延长六个月",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "summary": "美中同意将贸易休战延长半年，但特朗普考虑收紧对华芯片限制，北京方面对此表示批评。",
-      "importance": 9
+      "title": "美芯片管制致供应链风险，中方警告将反制",
+      "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "summary": "中国商务部回应特朗普签署芯片管制法案，警告将对全球供应链造成“大规模冲击”，并称将采取必要措施维护自身权益。（多家报道）",
+      "importance": 10
     },
     {
-      "title": "中国央行警示债市风险，收益率创历史新低",
+      "title": "中国央行警示债市风险，关注非理性交易",
       "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
       "source": "Bloomberg Markets",
-      "summary": "中国央行对债券市场风险发出警告，称将密切监控主要投资者的非理性交易，此前债市大涨使收益率跌至纪录低位。",
+      "summary": "中国央行就债券市场风险发出警示，表示将密切监控主要投资者的非理性交易，此前收益率跌至历史新低引发担忧。",
       "importance": 8
     },
     {
-      "title": "银行面临 AI 辅助网络攻击浪潮",
+      "title": "银行面临 AI 辅助攻击浪潮，网络安全告急",
       "url": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?syn-25a6b1a6=1",
       "source": "Financial Times",
-      "summary": "金融机构因持有大量资金而成为黑客重点目标，AI 工具降低了攻击门槛，企业网络入侵事件激增。",
+      "summary": "金融机构因持有资金成为 AI 辅助网络攻击的重灾区，企业网络违规激增，报告称“黑客技术已平民化”，凸显安全防护压力。",
       "importance": 8
     },
     {
-      "title": "能源进口国 2026 年燃料成本增加 6800 亿美元",
-      "url": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
+      "title": "亚马逊开放 AI 购物助手，与 Meta 等洽谈合作",
+      "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
       "source": "Financial Times",
-      "summary": "伊朗战争与乌克兰对俄油设施的攻击推高了燃料价格，能源进口国全年额外支出达 6800 亿美元。",
+      "summary": "电商巨头亚马逊与 AI 智能体 Instinct 合作推荐产品，并探讨与 Meta、OpenAI 的进一步合作，尽管此举可能冲击其广告收入。",
       "importance": 7
-    },
-    {
-      "title": "私人信贷市场在困境中韧性存活",
-      "url": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
-      "source": "The Economist Finance",
-      "summary": "尽管违约率上升，私人信贷市场仍艰难维持，但分析师担心后续压力可能引发更广泛风险。",
-      "importance": 6
     }
   ],
   "politics_briefs": [
     {
-      "title": "特朗普签署限制对华先进计算芯片法案",
-      "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-      "source": "NPR World",
-      "summary": "特朗普宣布将签署法案限制中国获取美国先进计算芯片，但会行使总统自由裁量权决定具体出售哪些芯片。",
-      "importance": 9
-    },
-    {
-      "title": "芬兰疑似击落俄巡航导弹，称非蓄意攻击",
-      "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
-      "source": "NYT World",
-      "summary": "芬兰总统称坠毁物体「很可能」是俄巡航导弹，并表示这不像是蓄意攻击，俄乌冲突外溢引发关注。",
+      "title": "教皇与英王圣诞致辞同警 AI 风险",
+      "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+      "source": "The Guardian",
+      "summary": "教皇利奥在圣诞致辞中谴责战争“黑暗”，并警告 AI 风险；英国国王查尔斯也强调技术不应“遮蔽人性之光”。（多家报道）",
       "importance": 8
     },
     {
-      "title": "教皇圣诞文告谴责战争与 AI 风险",
-      "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
-      "source": "The Guardian",
-      "summary": "教皇利奥在圣诞文告中哀叹「战争的黑暗」，并警告人工智能风险，呼吁结束乌克兰、苏丹和加沙的平民苦难。",
+      "title": "俄乌圣诞停火结束，未报告大规模袭击",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "summary": "俄乌圣诞短暂停火于 25 日结束，未发生重大袭击。该停火是美国斡旋的三次停火之一，覆盖圣诞、新年和东正教圣诞。",
+      "importance": 7
+    },
+    {
+      "title": "芬兰称击落物体疑为俄巡航导弹",
+      "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+      "source": "NYT World",
+      "summary": "芬兰总统斯图布表示，击落物体“很可能”是俄罗斯巡航导弹，但非蓄意攻击。事件显示俄乌冲突波及邻国风险上升。",
       "importance": 7
     }
   ],
-  "editor_note": "今日焦点集中在美中贸易延展与科技监管并存，地缘冲突与 AI 风险交织，市场情绪谨慎但暂未失控。",
+  "editor_note": "今日信号集中于中美芯片博弈、AI 治理呼声与俄乌局势延续。市场与政策共振，需关注后续落地细节，保持理性预期。",
   "keywords": [
-    "美中贸易",
-    "AI 监管",
-    "芯片限制",
-    "金融黑客",
+    "芯片管制",
+    "中美贸易",
+    "AI 安全",
     "债市风险",
-    "俄乌冲突",
-    "圣诞文告",
-    "网络攻击"
+    "网络安全",
+    "俄乌停火",
+    "圣诞致辞",
+    "供应链"
   ],
   "trading": {
-    "market_overview": "美股：SPY 现价 740.23，站上 SMA50 738.61，MACD 金叉、多头排列，RSI 56.8，偏强；QQQ 现价 680.84 低于 SMA200 688.55，但 MACD 1.28 高于信号 -4.57，短期动能修复；META 领涨，RSI 68.6、多头排列，最强势。加密：总市值 1.82T，24h -2.78%，恐慌贪婪指数 15（极度恐慌）；BTC 现价 49367.26 低于 SMA200 68442.97，空头排列，RSI 47.9；ETH 同样空头排列，RSI 52.2，整体弱势。中概：BABA 现价 85.29 低于 SMA200 113.61，空头排列，RSI 42.7，最弱；PDD 站上 SMA200 87.46，RSI 59.6，偏强；腾讯 0700.HK 低于 SMA200 439.7，空头排列。商品外汇：黄金 GC=F 现价 3646.7 低于 SMA200 4280.67，RSI 42.9，空头排列；WTI 原油 CL=F 同样低于 SMA50 88.33、SMA200 89.55，死叉(SMA50↓SMA200)，空头排列；美元指数 DXY 106.06 高于 SMA200 100.85，多头排列但 MACD 接近死叉，RSI 62.8；10Y 美债收益率 ^TNX 5.03 高于 SMA200 4.70，MACD 金叉、多头排列，RSI 55.8。整体：美股偏强、加密弱、中概分化、商品偏弱，美元和美债偏强。",
+    "market_overview": "美股整体偏强修复：SPY 涨 0.79%、QQQ 涨 0.53%，科技股中 META 呈多头排列（RSI 68.6）、NVDA 仍空头排列但出现反弹；加密市场极度恐慌（指数 15），BTC 跌 49.1% 距高点、ETH 跌 53.3% 距高点，均空头排列，但 BTC 近 5 日反弹 7.33%；中概表现分化，PDD 与 JD 反弹较强，BABA 与腾讯仍偏弱；商品与外汇方面，黄金与原油均空头排列（黄金 RSI 42.9、原油 RSI 45.2），美元指数接近 52 周高点但 MACD 出现死叉，10Y 美债收益率金叉且多头排列。整体市场风险偏好中性，但加密极度恐慌提示避险情绪浓厚。",
     "watchlist": [
       {
         "symbol": "META",
         "display_name": "Meta (META)",
         "stance": "偏上行",
-        "rationale": "RSI 68.6 逼近超买区，MACD 25.24 高于信号 16.31，红柱扩张；现价 736.89 高于 SMA20 672.08、SMA50 648.90、SMA200 629.67，呈标准多头排列，近 5 日涨 4.7%，动能强劲。"
+        "rationale": "RSI 68.6 接近超买区但未极端，价格 736.89 高于 SMA20 672.08、SMA50 648.90、SMA200 629.67 呈多头排列，MACD 25.24 高于信号 16.31 且柱体为正，近 5 日涨 4.7%，动能偏强。"
       },
       {
         "symbol": "NVDA",
         "display_name": "Nvidia (NVDA)",
         "stance": "偏下行",
-        "rationale": "现价 141.83 低于 SMA50 167.21、SMA200 198.07，空头排列明确；MACD -7.65 仍为绿柱，RSI 47.4 中性偏弱，距 52 周高 -41.72%，技术形态承压。"
+        "rationale": "价格 141.83 低于 SMA50 167.21 和 SMA200 198.07，空头排列明显，MACD -7.65 仍为负但略收敛于信号 -11.14，RSI 47.4 中性偏低，近 5 日涨 2.95% 属超跌反弹，中期趋势仍弱。"
       },
       {
-        "symbol": "BABA",
-        "display_name": "阿里巴巴 (BABA)",
+        "symbol": "USDCNY=X",
+        "display_name": "美元/人民币 (USDCNY=X)",
         "stance": "偏下行",
-        "rationale": "现价 85.29 低于 SMA20 85.94、SMA50 93.35、SMA200 113.61，空头排列；MACD -2.35 绿柱，RSI 42.7 偏弱，距 52 周高 -52.9%，趋势偏空。"
+        "rationale": "价格 6.67 逼近 52 周低点（距低 0.35%），RSI 41.6 偏弱，价格低于 SMA200 6.75 且呈空头排列，近 1 日跌 0.51%，MACD 0.0069 略高于信号 0.0061 但柱体微小，下行压力明显。"
+      },
+      {
+        "symbol": "SPY",
+        "display_name": "S&P 500 ETF (SPY)",
+        "stance": "中性",
+        "rationale": "价格 740.23 高于 SMA20 722.45 和 SMA200 737.04，但略高于 SMA50 738.61，MACD -2.03 已金叉信号 -6.47（柱体转正），RSI 56.8 中性，近 5 日涨 2.93%，趋势修复中但尚未完全转强。"
       },
       {
         "symbol": "PDD",
         "display_name": "拼多多 (PDD)",
         "stance": "中性",
-        "rationale": "RSI 59.6 中性偏强，MACD 1.52 略高于信号 1.51，接近临界；现价 90.13 站上 SMA20 87.82、SMA50 83.65、SMA200 87.46，但上方 52 周高仍有 -28.1%，多空交织。"
-      },
-      {
-        "symbol": "DX-Y.NYB",
-        "display_name": "美元指数 (DX-Y.NYB)",
-        "stance": "中性",
-        "rationale": "RSI 62.8 偏强，MACD 0.76 略低于信号 0.78，接近死叉；现价 106.06 高于 SMA20 105.42、SMA50 103.69、SMA200 100.85，多头排列，但近 1 日 -0.29%，动量有所放缓。"
+        "rationale": "价格 90.13 高于 SMA20 87.82、SMA50 83.65 和 SMA200 87.46，RSI 59.6 中性偏强，MACD 1.52 与信号 1.51 几乎重合（柱体仅 0.01），近 5 日涨 4.45%，多空信号接近均衡，方向待确认。"
       }
     ],
-    "risk_caveat": "以上内容基于公开行情数据的技术指标计算与文本摘要，不构成任何投资建议。过去走势不代表未来表现，市场风险自负。",
+    "risk_caveat": "过去走势不代表未来表现，以上仅基于公开技术指标（如 RSI、MACD、均线位置）进行客观解读，不构成任何投资建议。仅供技术指标解读参考，市场可能因突发消息或流动性变化而迅速改变技术形态。",
     "tickers": [
       {
         "symbol": "SPY",
@@ -381,18 +367,18 @@
         "group": "crypto",
         "currency": "USD",
         "exchangeName": "CCC",
-        "currentPrice": 49367.26,
-        "pct1Day": 0.36546667451292303,
-        "pct5Day": 6.380448517763443,
-        "pct52WeekHigh": -49.553487307455704,
-        "pct52WeekLow": 20.80888940442097,
-        "sma20": 46844.721484375,
-        "sma50": 56594.844375,
-        "sma200": 68442.9655859375,
-        "rsi14": 47.886967887787065,
-        "macd": -2378.163094089061,
-        "macdSignal": -3532.7459528387903,
-        "macdHistogram": 1154.5828587497294,
+        "currentPrice": 49806.74,
+        "pct1Day": 1.2589457797765031,
+        "pct5Day": 7.327474532871152,
+        "pct52WeekHigh": -49.1043995234037,
+        "pct52WeekLow": 21.88436109791691,
+        "sma20": 46866.6953125,
+        "sma50": 56603.63390625,
+        "sma200": 68445.16296875,
+        "rsi14": 49.022959989035606,
+        "macd": -2343.1051346873573,
+        "macdSignal": -3525.7343609584495,
+        "macdHistogram": 1182.6292262710922,
         "trend": "bearish",
         "rsiState": "normal",
         "signals": [
@@ -408,18 +394,18 @@
         "group": "crypto",
         "currency": "USD",
         "exchangeName": "CCC",
-        "currentPrice": 1574.52,
-        "pct1Day": 0.9310456563781705,
-        "pct5Day": 2.2311049324837886,
-        "pct52WeekHigh": -53.66193632021352,
-        "pct52WeekLow": 26.414477336769433,
-        "sma20": 1475.0227478027343,
-        "sma50": 1662.43990234375,
-        "sma200": 2035.1686779785157,
-        "rsi14": 52.1861365836799,
-        "macd": -29.161611109655496,
-        "macdSignal": -60.706255945103045,
-        "macdHistogram": 31.54464483544755,
+        "currentPrice": 1585.49,
+        "pct1Day": 1.6342527104965505,
+        "pct5Day": 2.943369763104771,
+        "pct52WeekHigh": -53.339089637689796,
+        "pct52WeekLow": 27.295232624974325,
+        "sma20": 1475.5712463378907,
+        "sma50": 1662.6593017578125,
+        "sma200": 2035.2235278320313,
+        "rsi14": 53.07888536890094,
+        "macd": -28.286513731628474,
+        "macdSignal": -60.53123646949764,
+        "macdHistogram": 32.24472273786917,
         "trend": "bearish",
         "rsiState": "normal",
         "signals": [
@@ -435,18 +421,18 @@
         "group": "crypto",
         "currency": "USD",
         "exchangeName": "CCC",
-        "currentPrice": 60.92,
-        "pct1Day": -0.5511630108255381,
-        "pct5Day": 2.484942365821765,
-        "pct52WeekHigh": -58.89782479624333,
-        "pct52WeekLow": 14.936075015297135,
-        "sma20": 58.51035022735596,
-        "sma50": 67.78646560668945,
-        "sma200": 84.95730073928833,
-        "rsi14": 47.3901013356847,
-        "macd": -2.34456351624943,
-        "macdSignal": -3.6147117924524084,
-        "macdHistogram": 1.2701482762029785,
+        "currentPrice": 61.2,
+        "pct1Day": -0.09407708901055188,
+        "pct5Day": 2.9559828100507572,
+        "pct52WeekHigh": -58.708911318616074,
+        "pct52WeekLow": 15.46434325239962,
+        "sma20": 58.52435035705567,
+        "sma50": 67.79206565856934,
+        "sma200": 84.9587007522583,
+        "rsi14": 47.956899855687944,
+        "macd": -2.3222271269849344,
+        "macdSignal": -3.6102445145995095,
+        "macdHistogram": 1.288017387614575,
         "trend": "bearish",
         "rsiState": "normal",
         "signals": [
@@ -625,18 +611,18 @@
         "group": "commodity-fx",
         "currency": "CNY",
         "exchangeName": "CCY",
-        "currentPrice": 6.6702,
-        "pct1Day": -0.5219858362613503,
-        "pct5Day": -0.5219858362613503,
-        "pct52WeekHigh": -5.091064314171874,
-        "pct52WeekLow": 0.33393501805055154,
-        "sma20": 6.6819100856781,
-        "sma50": 6.675300025939942,
-        "sma200": 6.748927490711212,
-        "rsi14": 41.02582024304487,
-        "macd": 0.006772194574410584,
-        "macdSignal": 0.0061014566589594026,
-        "macdHistogram": 0.0006707379154511812,
+        "currentPrice": 6.6713,
+        "pct1Day": -0.5055806586684695,
+        "pct5Day": -0.5055806586684695,
+        "pct52WeekHigh": -5.075412635173592,
+        "pct52WeekLow": 0.3504813477737647,
+        "sma20": 6.681965088844299,
+        "sma50": 6.675322027206421,
+        "sma200": 6.748932991027832,
+        "rsi14": 41.57256618258414,
+        "macd": 0.006859948913644942,
+        "macdSignal": 0.006119007526806274,
+        "macdHistogram": 0.000740941386838668,
         "trend": "bearish",
         "rsiState": "normal",
         "signals": [
@@ -752,13 +738,13 @@
       "timestamp": "2026-12-25T00:00:00.000Z"
     },
     "crypto_global": {
-      "totalMarketCapUsd": 1823984682713.2432,
-      "total24hVolumeUsd": 68958813472.14456,
-      "marketCapChangePct24h": -2.7825078968557255,
-      "btcDominance": 54.44681752385141,
-      "ethDominance": 10.555767654494923,
+      "totalMarketCapUsd": 1836655325723.6199,
+      "total24hVolumeUsd": 59961952795.87115,
+      "marketCapChangePct24h": -0.848811528003653,
+      "btcDominance": 54.489522004655825,
+      "ethDominance": 10.569815230344684,
       "activeCryptocurrencies": 20592
     },
-    "generated_at": "2026-12-25T16:37:52.635Z"
+    "generated_at": "2026-12-25T21:59:39.484Z"
   }
 }
